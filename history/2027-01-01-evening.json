@@ -1,0 +1,85 @@
+{
+  "as_of": "2027-01-01T17:22:14+00:00",
+  "measurement_scope": "private cloud research pipeline; public reference data only",
+  "specialties_with_published_research": 5,
+  "research_notes": 17,
+  "ai_reviewed_candidates_not_certified": 0,
+  "independent_publisher_labels": 13,
+  "source_pages": 23,
+  "rejected_proposals_latest_per_specialty": 15,
+  "real_robot_execution": false,
+  "specialties": [
+    {
+      "specialty": "cook",
+      "research_notes": 4,
+      "ai_reviewed_candidates_not_certified": 0,
+      "rejected_last_run": 3,
+      "last_checked": "2027-01-01T17:21:29+00:00",
+      "version": "0.1-d1446d37a327",
+      "ai_stage": "completed",
+      "depth_target": 1000,
+      "depth_remaining": 996
+    },
+    {
+      "specialty": "document-digitization-clerk",
+      "research_notes": 1,
+      "ai_reviewed_candidates_not_certified": 0,
+      "rejected_last_run": 4,
+      "last_checked": "2027-01-01T17:20:55+00:00",
+      "version": "0.1-fc258e91ba18",
+      "ai_stage": "completed",
+      "depth_target": 1000,
+      "depth_remaining": 999
+    },
+    {
+      "specialty": "gardener",
+      "research_notes": 6,
+      "ai_reviewed_candidates_not_certified": 0,
+      "rejected_last_run": 2,
+      "last_checked": "2027-01-01T17:21:57+00:00",
+      "version": "0.1-514249bb1518",
+      "ai_stage": "completed",
+      "depth_target": 1000,
+      "depth_remaining": 994
+    },
+    {
+      "specialty": "librarian",
+      "research_notes": 3,
+      "ai_reviewed_candidates_not_certified": 0,
+      "rejected_last_run": 3,
+      "last_checked": "2027-01-01T06:45:01+00:00",
+      "version": "0.1-0a9e60643ad5",
+      "ai_stage": "completed",
+      "depth_target": 1000,
+      "depth_remaining": 997
+    },
+    {
+      "specialty": "recycling-sorter",
+      "research_notes": 3,
+      "ai_reviewed_candidates_not_certified": 0,
+      "rejected_last_run": 3,
+      "last_checked": "2027-01-01T06:45:42+00:00",
+      "version": "0.1-9b2442ca3346",
+      "ai_stage": "completed",
+      "depth_target": 1000,
+      "depth_remaining": 997
+    }
+  ],
+  "software_tests_passed": 12,
+  "software_tests_total": 12,
+  "first_depth_milestone_per_specialty": 1000,
+  "queued_specialties_not_published": 14,
+  "last_worker_run": {
+    "started_at": "2027-01-01T17:20:19+00:00",
+    "completed_at": "2027-01-01T17:21:57+00:00",
+    "status": "passed",
+    "roles_checked": 3,
+    "role_results_passed": 3
+  },
+  "comparison_morning_baseline": {
+    "specialties": 4,
+    "research_notes": 12,
+    "source_pages": 18,
+    "publisher_labels": 12
+  }
+}
