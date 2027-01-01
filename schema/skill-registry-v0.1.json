@@ -1,0 +1,33 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Open Robot Skill Factory research registry v0.1",
+  "type": "object",
+  "required": ["schema_version", "specialty", "status", "executable", "version", "sources", "notes", "ai_candidates", "ai_stage", "jurisdiction"],
+  "properties": {
+    "schema_version": {"const": "0.1"},
+    "specialty": {"type": "string", "pattern": "^[a-z0-9][a-z0-9-]{0,60}$"},
+    "status": {"const": "research_only_no_robot_execution"},
+    "executable": {"const": false},
+    "version": {"type": "string", "pattern": "^0\\.1-[0-9a-f]{12}$"},
+    "jurisdiction": {"type": "string"},
+    "ai_stage": {"enum": ["completed","not_run"]},
+    "sources": {"type": "array", "items": {"type": "object","required":["url","publisher","jurisdiction","sha256"],"properties":{"url":{"type":"string","format":"uri"},"publisher":{"type":"string"},"jurisdiction":{"type":"string"},"sha256":{"type":"string","pattern":"^[a-f0-9]{64}$"}}}},
+    "notes": {"type": "array", "items": {"$ref": "#/$defs/note"}},
+    "ai_candidates": {"type": "array", "maxItems": 3, "items": {"$ref": "#/$defs/note"}}
+  },
+  "$defs": {
+    "note": {
+      "type": "object",
+      "required": ["id","title","note","source_evidence","review","status","executable"],
+      "properties": {
+        "id": {"type":"string"},
+        "title":{"type":"string"},
+        "note":{"type":"string","maxLength":500},
+        "status":{"const":"research_only_no_robot_execution"},
+        "executable":{"const":false},
+        "review":{"enum":["rule_corroborated","ai_reviewed_candidate_not_certified"]},
+        "source_evidence":{"type":"array","minItems":2,"items":{"type":"object","required":["id","url","publisher","source_sha256"],"properties":{"id":{"type":"string"},"url":{"type":"string","format":"uri"},"publisher":{"type":"string"},"source_sha256":{"type":"string","pattern":"^[a-f0-9]{64}$"}},"not":{"required":["text"]}}}
+      }
+    }
+  }
+}

@@ -1,0 +1,190 @@
+{
+  "ai_candidates": [],
+  "ai_stage": "completed",
+  "executable": false,
+  "jurisdiction": "General hygiene concepts; source-specific jurisdictions are retained. No temperature, time, allergen or appliance-control policy is generated.",
+  "notes": [
+    {
+      "executable": false,
+      "id": "cold-storage",
+      "limits": "No physical control, no verified execution, no region-specific numerical guidance.",
+      "note": "Perishable foods require appropriately prompt cold storage according to applicable guidance.",
+      "review": "rule_corroborated",
+      "source_evidence": [
+        {
+          "authority": "US FDA",
+          "id": "4330723156fe77c1",
+          "jurisdiction": "US",
+          "publisher": "FDA",
+          "source_sha256": "5c118dd5fb7ccb815f2310c82d95bfbaf2b0cef029f990bc89549c635afd2c8c",
+          "support_block_ids": [
+            "7d56dcb561d0b01f",
+            "fa869e53ece9cbf4",
+            "6706a9ad9e5eca54"
+          ],
+          "url": "https://www.fda.gov/food/buy-store-serve-safe-food/safe-food-handling"
+        },
+        {
+          "authority": "US CDC",
+          "id": "81307d65cf619549",
+          "jurisdiction": "US",
+          "publisher": "CDC",
+          "source_sha256": "80785902680679b80c8db3d95662ef1b438e916e8cbc999c0fe61a8aa83979c5",
+          "support_block_ids": [
+            "d4579e17b0faa6ca",
+            "efefdf593baa27b8",
+            "f07e2fdb972f123c"
+          ],
+          "url": "https://www.cdc.gov/food-safety/prevention/index.html"
+        }
+      ],
+      "status": "research_only_no_robot_execution",
+      "title": "Cold storage"
+    },
+    {
+      "executable": false,
+      "id": "cooking-verification",
+      "limits": "No physical control, no verified execution, no region-specific numerical guidance.",
+      "note": "Use appropriate validated cooking guidance and measurements rather than appearance alone.",
+      "review": "rule_corroborated",
+      "source_evidence": [
+        {
+          "authority": "US FDA",
+          "id": "0eae99bc27c6426f",
+          "jurisdiction": "US",
+          "publisher": "FDA",
+          "source_sha256": "5c118dd5fb7ccb815f2310c82d95bfbaf2b0cef029f990bc89549c635afd2c8c",
+          "support_block_ids": [
+            "de2fd51637179ee5",
+            "2b7fa30d46b7bfaf",
+            "86a51eb50db1b593"
+          ],
+          "url": "https://www.fda.gov/food/buy-store-serve-safe-food/safe-food-handling"
+        },
+        {
+          "authority": "US CDC",
+          "id": "8d328390e56b555a",
+          "jurisdiction": "US",
+          "publisher": "CDC",
+          "source_sha256": "80785902680679b80c8db3d95662ef1b438e916e8cbc999c0fe61a8aa83979c5",
+          "support_block_ids": [
+            "046f07a8b0d5f141",
+            "10a5ddd82d144451",
+            "daf60f88329f4925"
+          ],
+          "url": "https://www.cdc.gov/food-safety/prevention/index.html"
+        }
+      ],
+      "status": "research_only_no_robot_execution",
+      "title": "Cooking verification"
+    },
+    {
+      "executable": false,
+      "id": "cross-contamination",
+      "limits": "No physical control, no verified execution, no region-specific numerical guidance.",
+      "note": "Keep raw food that may carry pathogens apart from ready-to-eat food.",
+      "review": "rule_corroborated",
+      "source_evidence": [
+        {
+          "authority": "US FDA",
+          "id": "378fdea68c3e72af",
+          "jurisdiction": "US",
+          "publisher": "FDA",
+          "source_sha256": "5c118dd5fb7ccb815f2310c82d95bfbaf2b0cef029f990bc89549c635afd2c8c",
+          "support_block_ids": [
+            "d31786beb0926edb",
+            "8fb28f2c45af7897",
+            "76c5f68cd0962119"
+          ],
+          "url": "https://www.fda.gov/food/buy-store-serve-safe-food/safe-food-handling"
+        },
+        {
+          "authority": "US CDC",
+          "id": "fa4fa2d369e06d8c",
+          "jurisdiction": "US",
+          "publisher": "CDC",
+          "source_sha256": "80785902680679b80c8db3d95662ef1b438e916e8cbc999c0fe61a8aa83979c5",
+          "support_block_ids": [
+            "b9b69c1dcfd134db",
+            "347e6bfbec39abe9",
+            "c85178a2051d1c07"
+          ],
+          "url": "https://www.cdc.gov/food-safety/prevention/index.html"
+        }
+      ],
+      "status": "research_only_no_robot_execution",
+      "title": "Cross-contamination prevention"
+    },
+    {
+      "executable": false,
+      "id": "kitchen-hygiene",
+      "limits": "No physical control, no verified execution, no region-specific numerical guidance.",
+      "note": "Food preparation requires clean hands, utensils and work surfaces.",
+      "review": "rule_corroborated",
+      "source_evidence": [
+        {
+          "authority": "US FDA",
+          "id": "8da24b7f9bb55eb2",
+          "jurisdiction": "US",
+          "publisher": "FDA",
+          "source_sha256": "5c118dd5fb7ccb815f2310c82d95bfbaf2b0cef029f990bc89549c635afd2c8c",
+          "support_block_ids": [
+            "1a5c3e1622ac6a35",
+            "e79775a0935a0dab",
+            "ee05390b3c9027cd"
+          ],
+          "url": "https://www.fda.gov/food/buy-store-serve-safe-food/safe-food-handling"
+        },
+        {
+          "authority": "US CDC",
+          "id": "c560110d46c5ecfa",
+          "jurisdiction": "US",
+          "publisher": "CDC",
+          "source_sha256": "80785902680679b80c8db3d95662ef1b438e916e8cbc999c0fe61a8aa83979c5",
+          "support_block_ids": [
+            "862fec501879c6a5",
+            "124795e83d23114d",
+            "956402585db9611e"
+          ],
+          "url": "https://www.cdc.gov/food-safety/prevention/index.html"
+        }
+      ],
+      "status": "research_only_no_robot_execution",
+      "title": "Kitchen hygiene"
+    }
+  ],
+  "schema_version": "0.1",
+  "sources": [
+    {
+      "authority": "US CDC",
+      "jurisdiction": "US",
+      "publisher": "CDC",
+      "sha256": "da0579771c9f4b0f0306fc6296ef460f6eba0568e3b3e5ebf6af50506c9e920d",
+      "url": "https://www.cdc.gov/food-safety/communication-resources/clean-refrigerator-steps.html"
+    },
+    {
+      "authority": "US CDC",
+      "jurisdiction": "US",
+      "publisher": "CDC",
+      "sha256": "7280aab157b5294bfae7dedf14d5f888efbef904b0e86d4dd0a8f33a359ff36c",
+      "url": "https://www.cdc.gov/food-safety/foods/safer-food-choices.html"
+    },
+    {
+      "authority": "US CDC",
+      "jurisdiction": "US",
+      "publisher": "CDC",
+      "sha256": "80785902680679b80c8db3d95662ef1b438e916e8cbc999c0fe61a8aa83979c5",
+      "url": "https://www.cdc.gov/food-safety/prevention/index.html"
+    },
+    {
+      "authority": "US FDA",
+      "jurisdiction": "US",
+      "publisher": "FDA",
+      "sha256": "5c118dd5fb7ccb815f2310c82d95bfbaf2b0cef029f990bc89549c635afd2c8c",
+      "url": "https://www.fda.gov/food/buy-store-serve-safe-food/safe-food-handling"
+    }
+  ],
+  "specialty": "cook",
+  "status": "research_only_no_robot_execution",
+  "version": "0.1-d1446d37a327"
+}

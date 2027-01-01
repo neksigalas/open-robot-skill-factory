@@ -1,2 +1,38 @@
-# open-robot-skill-factory
-Autonomous, evidence-linked occupational skill discovery and evolving research knowledge for embodied AI, robots and AI agents.
+# Open Robot Skill Factory
+
+An evolving, evidence-linked occupational knowledge library for embodied AI, robotics research and AI agents.
+
+Our goal is to make occupational knowledge discoverable, structured and continuously refreshed before general-purpose robots become common. This is a public **research library**, not a robot control framework, safety certification, or guarantee of real-world competence.
+
+## Public library
+
+| Specialty | Research notes | Status |
+| --- | ---: | --- |
+| [Cook / culinary knowledge](library/cook/SKILL.md) | 4 | Initial research pilot |
+
+The [machine-readable registry](library/cook/skills.json) contains concise research notes, source URLs, publisher identities, jurisdiction, evidence identifiers and source hashes. The [last-run report](library/cook/last-run.json) records the check timestamp, accepted and rejected candidates, and unavailable sources. See [metrics.json](metrics.json) for the numerical baseline and [schema](schema/skill-registry-v0.1.json) for the data structure.
+
+## How to use this knowledge
+
+- Discover a specialty and inspect its `skills.json` registry.
+- Read each note together with its source evidence and limitations.
+- Recheck the underlying source and its jurisdiction before relying on it.
+- Treat all records as research references. Every record is marked non-executable. Physical robotic execution requires separate validation, appropriate equipment, supervision and an independent safety case.
+
+Examples of research topics in the pilot include kitchen hygiene, cross-contamination, cooking verification and cold storage. The library does not provide operational robot instructions.
+
+## Growth and transparency
+
+The project aims to expand across occupations and track meaningful growth: specialties with released content, distinct evidence-linked notes, independently labeled publishers, reviewed proposals, rejected proposals, freshness and successful updates. A queued occupation is not a completed skill. Candidate content is not verified physical performance.
+
+The initial benchmark (2027-01-01) ran in a separate research environment: 4 rule-corroborated notes, 4 source pages and 2 publishers; 3 AI proposals rejected, none accepted. Eight software tests passed. This is a pilot, not a fully autonomous professional skill factory yet. Automated publication is being established.
+
+## Search and integration
+
+For AI agents and developers, begin with [llms.txt](llms.txt), the data schema and the specialty registry. Use machine-readable paths rather than scraping rendered pages. This repository contains released research data and public documentation; the underlying collection, orchestration, review and publication engine is maintained separately.
+
+## Rights and limitations
+
+Public visibility does not grant an unrestricted commercial license. Third-party sources retain their respective rights; use only as permitted. No robotics performance or food-safety certification is claimed. Consult the original authoritative sources, applicable rules and qualified professionals for actual physical tasks.
+
+Related topics: robot skills library, occupational knowledge, embodied AI, AI agents, robotics research, evidence provenance, machine-readable skill registry, culinary knowledge.

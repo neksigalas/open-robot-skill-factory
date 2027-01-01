@@ -1,0 +1,14 @@
+{
+  "as_of": "2027-01-01T06:22:11+00:00",
+  "measurement_scope": "initial cloud research pipeline; not an unattended GitHub run",
+  "specialties_with_published_research": 1,
+  "research_notes": 4,
+  "ai_reviewed_candidates_not_certified": 0,
+  "independent_publisher_labels": 2,
+  "source_pages": 4,
+  "rejected_proposals": 3,
+  "software_tests_passed": 8,
+  "software_tests_total": 8,
+  "version": "0.1-d1446d37a327",
+  "real_robot_execution": false
+}

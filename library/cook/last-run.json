@@ -1,0 +1,30 @@
+{
+  "ai_candidate_notes": 0,
+  "ai_stage": "completed",
+  "changed": true,
+  "last_checked": "2027-01-01T06:22:11+00:00",
+  "publisher_count": 2,
+  "rejected": [
+    {
+      "id": "ai-0",
+      "reason": "Imperative or unsupported safety assurance"
+    },
+    {
+      "id": "ai-1",
+      "reason": "Imperative or unsupported safety assurance"
+    },
+    {
+      "id": "ai-2",
+      "reason": "Imperative or unsupported safety assurance"
+    }
+  ],
+  "source_count": 4,
+  "unavailable_sources": [
+    {
+      "error": "robots unavailable or disallows access",
+      "url": "https://www.who.int/activities/promoting-safe-food-handling"
+    }
+  ],
+  "verified_rule_notes": 4,
+  "version": "0.1-d1446d37a327"
+}

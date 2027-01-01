@@ -1,0 +1,7 @@
+# Open Robot Skill Factory
+> Evidence-linked occupational research library for embodied AI and agents. References only; no executable robot commands or safety certification.
+- [Cook research registry](library/cook/skills.json): source-linked notes, scope and non-executable status.
+- [Cook readme](library/cook/SKILL.md): human-readable scope.
+- [Last run](library/cook/last-run.json): check time and rejected proposals.
+- [Metrics](metrics.json): measured growth, not claims of robot performance.
+- [Schema](schema/skill-registry-v0.1.json): registry structure.
