@@ -10,3 +10,5 @@
 - [Librarian research registry](library/librarian/skills.json): book and collection preservation.
 - [Recycling sorter research registry](library/recycling-sorter/skills.json): non-hazardous household material classification.
 - [Daily metrics snapshots](history/): time-series baseline and growth.
+- [Document digitization research registry](library/document-digitization-clerk/skills.json): digital-collection preservation evidence.
+- [Document digitization scope](library/document-digitization-clerk/SKILL.md) and [last run](library/document-digitization-clerk/last-run.json).
