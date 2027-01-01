@@ -31,6 +31,11 @@ The initial benchmark (2027-01-01) ran in a separate research environment: 4 rul
 
 For AI agents and developers, begin with [llms.txt](llms.txt), the data schema and the specialty registry. Use machine-readable paths rather than scraping rendered pages. This repository contains released research data and public documentation; the underlying collection, orchestration, review and publication engine is maintained separately.
 
+
+## Contact and collaboration
+
+Have a suggested occupation, reliable source, integration idea, correction, or research partnership? [Contact the project through GitHub Issues](https://github.com/neksigalas/open-robot-skill-factory/issues/new) or [browse existing discussions and requests](https://github.com/neksigalas/open-robot-skill-factory/issues). For a professional inquiry, open an issue titled **Collaboration inquiry** and describe your organization and the goal; do not post private contact details or confidential information publicly. Maintained by [neksigalas](https://github.com/neksigalas).
+
 ## Rights and limitations
 
 Public visibility does not grant an unrestricted commercial license. Third-party sources retain their respective rights; use only as permitted. No robotics performance or food-safety certification is claimed. Consult the original authoritative sources, applicable rules and qualified professionals for actual physical tasks.
