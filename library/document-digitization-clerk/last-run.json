@@ -1,0 +1,42 @@
+{
+  "ai_candidate_notes": 0,
+  "ai_stage": "completed",
+  "changed": true,
+  "last_checked": "2027-01-01T17:20:55+00:00",
+  "publisher_count": 2,
+  "rejected": [
+    {
+      "id": "metadata-context",
+      "reason": "Fewer than two corroborating publishers"
+    },
+    {
+      "id": "technical-metadata",
+      "reason": "Fewer than two corroborating publishers"
+    },
+    {
+      "id": "record-relationships",
+      "reason": "Fewer than two corroborating publishers"
+    },
+    {
+      "id": "ai-227815004d00",
+      "reason": "Additional editorial check: geographic diversification and safety assurance not both directly supported by cited evidence; do not count a paraphrase as a distinct note."
+    }
+  ],
+  "source_count": 5,
+  "unavailable_sources": [
+    {
+      "error": "HTTP Error 403: Forbidden",
+      "url": "https://www.loc.gov/programs/digital-collections-management/glossary/"
+    },
+    {
+      "error": "HTTP Error 403: Forbidden",
+      "url": "https://www.loc.gov/programs/digital-collections-management/inventory-and-custody/use-of-approved-inventory-systems/"
+    },
+    {
+      "error": "HTTP Error 403: Forbidden",
+      "url": "https://siarchives.si.edu/what-we-do/digitization"
+    }
+  ],
+  "verified_rule_notes": 1,
+  "version": "0.1-fc258e91ba18"
+}
