@@ -1,0 +1,30 @@
+{
+  "ai_candidate_notes": 0,
+  "ai_stage": "completed",
+  "changed": true,
+  "last_checked": "2027-01-01T06:45:01+00:00",
+  "publisher_count": 3,
+  "rejected": [
+    {
+      "id": "ai-0",
+      "reason": "Imperative or unsupported safety assurance"
+    },
+    {
+      "id": "ai-1",
+      "reason": "Imperative or unsupported safety assurance"
+    },
+    {
+      "id": "ai-2",
+      "reason": "Proposal outside short declarative word budget"
+    }
+  ],
+  "source_count": 4,
+  "unavailable_sources": [
+    {
+      "error": "Redirect outside allowed source scope",
+      "url": "https://www.loc.gov/preservation/about/faqs/books.html"
+    }
+  ],
+  "verified_rule_notes": 3,
+  "version": "0.1-0a9e60643ad5"
+}

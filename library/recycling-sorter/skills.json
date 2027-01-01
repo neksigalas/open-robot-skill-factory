@@ -1,0 +1,212 @@
+{
+  "ai_candidates": [],
+  "ai_stage": "completed",
+  "executable": false,
+  "jurisdiction": "Local recycling acceptance varies. Source jurisdictions maintained. No operational sorting instructions.",
+  "notes": [
+    {
+      "executable": false,
+      "id": "clean-dry-materials",
+      "limits": "No physical control, no verified execution, no region-specific numerical guidance.",
+      "note": "Clean and dry conditions help preserve the value of materials collected for recycling.",
+      "review": "rule_corroborated",
+      "source_evidence": [
+        {
+          "authority": "US EPA",
+          "id": "60b40e7352bd5e33",
+          "jurisdiction": "US",
+          "publisher": "US EPA",
+          "source_sha256": "865665084e8d4dd3350e2a0940d6788edbce7959846adf9df262e2277eda72a4",
+          "support_block_ids": [
+            "cc47249b5ce254ac",
+            "af02338e59095286",
+            "3f7d8789e93411c1"
+          ],
+          "url": "https://www.epa.gov/circulareconomy/what-you-can-do-improve-recycling-rate"
+        },
+        {
+          "authority": "US EPA",
+          "id": "1ffde4d0eee61438",
+          "jurisdiction": "US",
+          "publisher": "US EPA",
+          "source_sha256": "19224bce3574ce27adc024e42b9e35a8fb083f9a13acdb45dcd5a7f2a5bedaeb",
+          "support_block_ids": [
+            "f41875f1a6f1e6a8",
+            "5d8ac3517c783a49",
+            "d863ff8eaaa06ac8"
+          ],
+          "url": "https://www.epa.gov/recycle/frequent-questions-recycling"
+        },
+        {
+          "authority": "South Oxfordshire District Council",
+          "id": "1809a851f263486e",
+          "jurisdiction": "UK, South Oxfordshire",
+          "publisher": "South Oxfordshire District Council",
+          "source_sha256": "24b231516864031e529f4d72f9804d3613d362393fb3668d467ead916ba23279",
+          "support_block_ids": [
+            "270197094243efe8",
+            "d4257a3b67720dd6",
+            "a41d8782bbb622e3"
+          ],
+          "url": "https://www.southoxon.gov.uk/south-oxfordshire-district-council/recycling-rubbish-and-waste/lets-get-real-about-recycling/"
+        }
+      ],
+      "status": "research_only_no_robot_execution",
+      "title": "Clean and dry recyclables"
+    },
+    {
+      "executable": false,
+      "id": "contamination",
+      "limits": "No physical control, no verified execution, no region-specific numerical guidance.",
+      "note": "Incorrect items and food residue can contaminate a recyclable material stream.",
+      "review": "rule_corroborated",
+      "source_evidence": [
+        {
+          "authority": "City of York Council",
+          "id": "7a11685ec8ae70d6",
+          "jurisdiction": "UK, York",
+          "publisher": "City of York Council",
+          "source_sha256": "91a56c21d0bcebdbec1a0132caec938684c85f67bd3e569bd60fb66cf461fd39",
+          "support_block_ids": [
+            "f96e62982d492a29",
+            "dc1452f43c4f3cf6",
+            "2fa53ff321e464dd"
+          ],
+          "url": "https://www.york.gov.uk/household-waste/household-recycling-collections"
+        },
+        {
+          "authority": "South Oxfordshire District Council",
+          "id": "40ab99b5d0087cd1",
+          "jurisdiction": "UK, South Oxfordshire",
+          "publisher": "South Oxfordshire District Council",
+          "source_sha256": "24b231516864031e529f4d72f9804d3613d362393fb3668d467ead916ba23279",
+          "support_block_ids": [
+            "d4257a3b67720dd6",
+            "a41d8782bbb622e3",
+            "6311dd0dcaca26fb"
+          ],
+          "url": "https://www.southoxon.gov.uk/south-oxfordshire-district-council/recycling-rubbish-and-waste/lets-get-real-about-recycling/"
+        }
+      ],
+      "status": "research_only_no_robot_execution",
+      "title": "Recycling contamination"
+    },
+    {
+      "executable": false,
+      "id": "local-acceptance",
+      "limits": "No physical control, no verified execution, no region-specific numerical guidance.",
+      "note": "Recycling eligibility depends on the rules of the local collection program rather than material alone.",
+      "review": "rule_corroborated",
+      "source_evidence": [
+        {
+          "authority": "US EPA",
+          "id": "1b1f807d9b0b5fe4",
+          "jurisdiction": "US",
+          "publisher": "US EPA",
+          "source_sha256": "865665084e8d4dd3350e2a0940d6788edbce7959846adf9df262e2277eda72a4",
+          "support_block_ids": [
+            "8ad725db6118566c",
+            "78ce95c92b730f36",
+            "cc47249b5ce254ac"
+          ],
+          "url": "https://www.epa.gov/circulareconomy/what-you-can-do-improve-recycling-rate"
+        },
+        {
+          "authority": "US EPA",
+          "id": "708bf7e348d38df1",
+          "jurisdiction": "US",
+          "publisher": "US EPA",
+          "source_sha256": "19224bce3574ce27adc024e42b9e35a8fb083f9a13acdb45dcd5a7f2a5bedaeb",
+          "support_block_ids": [
+            "8509241f2f71e3ec",
+            "9434b4c95c626f6a",
+            "d50c9091e5637225"
+          ],
+          "url": "https://www.epa.gov/recycle/frequent-questions-recycling"
+        },
+        {
+          "authority": "City of York Council",
+          "id": "4792541906bd4533",
+          "jurisdiction": "UK, York",
+          "publisher": "City of York Council",
+          "source_sha256": "91a56c21d0bcebdbec1a0132caec938684c85f67bd3e569bd60fb66cf461fd39",
+          "support_block_ids": [
+            "6b9991d234ff7269",
+            "bbeae5ded51d11c9",
+            "a23d59332e4e2d1a"
+          ],
+          "url": "https://www.york.gov.uk/household-waste/household-recycling-collections"
+        },
+        {
+          "authority": "South Oxfordshire District Council",
+          "id": "b66d7385694aaff9",
+          "jurisdiction": "UK, South Oxfordshire",
+          "publisher": "South Oxfordshire District Council",
+          "source_sha256": "24b231516864031e529f4d72f9804d3613d362393fb3668d467ead916ba23279",
+          "support_block_ids": [
+            "8a151f486afab8bc",
+            "20f81ed2c2ca8566",
+            "d0b7c440e0a4fb70"
+          ],
+          "url": "https://www.southoxon.gov.uk/south-oxfordshire-district-council/recycling-rubbish-and-waste/lets-get-real-about-recycling/"
+        },
+        {
+          "authority": "UK Government",
+          "id": "af5dab5bf8ddf5de",
+          "jurisdiction": "England",
+          "publisher": "UK Government",
+          "source_sha256": "8ca75727b999fa203f1ded8d0da68e166faef47c809d632f2c3631a9144bf199",
+          "support_block_ids": [
+            "9a687dc68c037de0",
+            "f35a09d76239ef9b",
+            "be3c4216f5e30b7d"
+          ],
+          "url": "https://www.gov.uk/guidance/simpler-recycling-household-recycling-in-england"
+        }
+      ],
+      "status": "research_only_no_robot_execution",
+      "title": "Local recycling acceptance"
+    }
+  ],
+  "schema_version": "0.1",
+  "sources": [
+    {
+      "authority": "US EPA",
+      "jurisdiction": "US",
+      "publisher": "US EPA",
+      "sha256": "865665084e8d4dd3350e2a0940d6788edbce7959846adf9df262e2277eda72a4",
+      "url": "https://www.epa.gov/circulareconomy/what-you-can-do-improve-recycling-rate"
+    },
+    {
+      "authority": "US EPA",
+      "jurisdiction": "US",
+      "publisher": "US EPA",
+      "sha256": "19224bce3574ce27adc024e42b9e35a8fb083f9a13acdb45dcd5a7f2a5bedaeb",
+      "url": "https://www.epa.gov/recycle/frequent-questions-recycling"
+    },
+    {
+      "authority": "UK Government",
+      "jurisdiction": "England",
+      "publisher": "UK Government",
+      "sha256": "8ca75727b999fa203f1ded8d0da68e166faef47c809d632f2c3631a9144bf199",
+      "url": "https://www.gov.uk/guidance/simpler-recycling-household-recycling-in-england"
+    },
+    {
+      "authority": "South Oxfordshire District Council",
+      "jurisdiction": "UK, South Oxfordshire",
+      "publisher": "South Oxfordshire District Council",
+      "sha256": "24b231516864031e529f4d72f9804d3613d362393fb3668d467ead916ba23279",
+      "url": "https://www.southoxon.gov.uk/south-oxfordshire-district-council/recycling-rubbish-and-waste/lets-get-real-about-recycling/"
+    },
+    {
+      "authority": "City of York Council",
+      "jurisdiction": "UK, York",
+      "publisher": "City of York Council",
+      "sha256": "91a56c21d0bcebdbec1a0132caec938684c85f67bd3e569bd60fb66cf461fd39",
+      "url": "https://www.york.gov.uk/household-waste/household-recycling-collections"
+    }
+  ],
+  "specialty": "recycling-sorter",
+  "status": "research_only_no_robot_execution",
+  "version": "0.1-9b2442ca3346"
+}

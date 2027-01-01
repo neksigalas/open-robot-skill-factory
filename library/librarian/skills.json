@@ -1,0 +1,205 @@
+{
+  "ai_candidates": [],
+  "ai_stage": "completed",
+  "executable": false,
+  "jurisdiction": "General preservation research; specific collections may require qualified conservators.",
+  "notes": [
+    {
+      "executable": false,
+      "id": "book-shelf-support",
+      "limits": "No physical control, no verified execution, no region-specific numerical guidance.",
+      "note": "Shelved volumes benefit from physical support to reduce strain on bindings.",
+      "review": "rule_corroborated",
+      "source_evidence": [
+        {
+          "authority": "Library of Congress",
+          "id": "9865da0be8c63961",
+          "jurisdiction": "US",
+          "publisher": "Library of Congress",
+          "source_sha256": "f05934a87481d776440ee47f3b5f59fc6cb625988ce9c767f03ea1c045662f18",
+          "support_block_ids": [
+            "2cea12ca8a225bd1",
+            "289f96a9ce668daa",
+            "11bb947d30775c3c"
+          ],
+          "url": "https://guides.loc.gov/preserving-your-books/storing"
+        },
+        {
+          "authority": "National Archives",
+          "id": "720393bf08a1d237",
+          "jurisdiction": "US",
+          "publisher": "National Archives",
+          "source_sha256": "49b447ef179daaa94be56aee303d1ff7e9ee7e4e153c5c6dd6a1be71d89250cd",
+          "support_block_ids": [
+            "5d744df848ab7c58",
+            "49e15869f0ad2265",
+            "6e6d207c38beb411"
+          ],
+          "url": "https://www.archives.gov/publications/prologue/2015/summer/preserving-books.html"
+        },
+        {
+          "authority": "National Archives",
+          "id": "b89a126620f28427",
+          "jurisdiction": "US",
+          "publisher": "National Archives",
+          "source_sha256": "02b177434e1a608fe07ffac59478305724882efd6003f6e4527e841a3bc5ba30",
+          "support_block_ids": [
+            "b0720cd4441f9bbb",
+            "6520397745f62f49",
+            "74af2e7f8f2b1762"
+          ],
+          "url": "https://www.archives.gov/preservation/holdings-maintenance/bound"
+        },
+        {
+          "authority": "Smithsonian Libraries",
+          "id": "8f5425ca0930f4ae",
+          "jurisdiction": "US",
+          "publisher": "Smithsonian Libraries",
+          "source_sha256": "2ec348b297fe469fb915cd38e776061ab480cb5fd82289f6fe100bf6de24743d",
+          "support_block_ids": [
+            "b2e965fb674ad213",
+            "9d65effeb85d8237",
+            "d2cba41e1014de29"
+          ],
+          "url": "https://library.si.edu/departments/special-collections/information-old-books"
+        }
+      ],
+      "status": "research_only_no_robot_execution",
+      "title": "Book support in shelving"
+    },
+    {
+      "executable": false,
+      "id": "light-exposure",
+      "limits": "No physical control, no verified execution, no region-specific numerical guidance.",
+      "note": "Reducing strong light exposure supports the preservation of paper-based library materials.",
+      "review": "rule_corroborated",
+      "source_evidence": [
+        {
+          "authority": "Library of Congress",
+          "id": "fb813f34a3682784",
+          "jurisdiction": "US",
+          "publisher": "Library of Congress",
+          "source_sha256": "f05934a87481d776440ee47f3b5f59fc6cb625988ce9c767f03ea1c045662f18",
+          "support_block_ids": [
+            "e05cfcda28e4c711",
+            "8483900bac2d100c",
+            "93ce680b2bef2593"
+          ],
+          "url": "https://guides.loc.gov/preserving-your-books/storing"
+        },
+        {
+          "authority": "National Archives",
+          "id": "51065112ef6a4561",
+          "jurisdiction": "US",
+          "publisher": "National Archives",
+          "source_sha256": "49b447ef179daaa94be56aee303d1ff7e9ee7e4e153c5c6dd6a1be71d89250cd",
+          "support_block_ids": [
+            "ceeca9703550c1e3",
+            "7ef2df98f82aed11",
+            "b89d0e42ce391592"
+          ],
+          "url": "https://www.archives.gov/publications/prologue/2015/summer/preserving-books.html"
+        },
+        {
+          "authority": "National Archives",
+          "id": "c6c2dc4b09f00e42",
+          "jurisdiction": "US",
+          "publisher": "National Archives",
+          "source_sha256": "02b177434e1a608fe07ffac59478305724882efd6003f6e4527e841a3bc5ba30",
+          "support_block_ids": [
+            "74af2e7f8f2b1762",
+            "28c58f0133414956",
+            "7286776c7123e639"
+          ],
+          "url": "https://www.archives.gov/preservation/holdings-maintenance/bound"
+        },
+        {
+          "authority": "Smithsonian Libraries",
+          "id": "84a2f5bb46ced5cd",
+          "jurisdiction": "US",
+          "publisher": "Smithsonian Libraries",
+          "source_sha256": "2ec348b297fe469fb915cd38e776061ab480cb5fd82289f6fe100bf6de24743d",
+          "support_block_ids": [
+            "68e163f9603cc9b5",
+            "6edf0487e6e379f4",
+            "f915d9b3c01967de"
+          ],
+          "url": "https://library.si.edu/departments/special-collections/information-old-books"
+        }
+      ],
+      "status": "research_only_no_robot_execution",
+      "title": "Light exposure and paper preservation"
+    },
+    {
+      "executable": false,
+      "id": "storage-environment",
+      "limits": "No physical control, no verified execution, no region-specific numerical guidance.",
+      "note": "Long-term preservation of books depends on stable storage conditions away from excess heat and moisture.",
+      "review": "rule_corroborated",
+      "source_evidence": [
+        {
+          "authority": "Library of Congress",
+          "id": "2130bdcd3e002314",
+          "jurisdiction": "US",
+          "publisher": "Library of Congress",
+          "source_sha256": "f05934a87481d776440ee47f3b5f59fc6cb625988ce9c767f03ea1c045662f18",
+          "support_block_ids": [
+            "c355413ab3c628bc",
+            "ddfab125305faf86",
+            "403371a3af7399c9"
+          ],
+          "url": "https://guides.loc.gov/preserving-your-books/storing"
+        },
+        {
+          "authority": "National Archives",
+          "id": "51065112ef6a4561",
+          "jurisdiction": "US",
+          "publisher": "National Archives",
+          "source_sha256": "49b447ef179daaa94be56aee303d1ff7e9ee7e4e153c5c6dd6a1be71d89250cd",
+          "support_block_ids": [
+            "ceeca9703550c1e3",
+            "7ef2df98f82aed11",
+            "b89d0e42ce391592"
+          ],
+          "url": "https://www.archives.gov/publications/prologue/2015/summer/preserving-books.html"
+        }
+      ],
+      "status": "research_only_no_robot_execution",
+      "title": "Storage environment"
+    }
+  ],
+  "schema_version": "0.1",
+  "sources": [
+    {
+      "authority": "Library of Congress",
+      "jurisdiction": "US",
+      "publisher": "Library of Congress",
+      "sha256": "f05934a87481d776440ee47f3b5f59fc6cb625988ce9c767f03ea1c045662f18",
+      "url": "https://guides.loc.gov/preserving-your-books/storing"
+    },
+    {
+      "authority": "Smithsonian Libraries",
+      "jurisdiction": "US",
+      "publisher": "Smithsonian Libraries",
+      "sha256": "2ec348b297fe469fb915cd38e776061ab480cb5fd82289f6fe100bf6de24743d",
+      "url": "https://library.si.edu/departments/special-collections/information-old-books"
+    },
+    {
+      "authority": "National Archives",
+      "jurisdiction": "US",
+      "publisher": "National Archives",
+      "sha256": "02b177434e1a608fe07ffac59478305724882efd6003f6e4527e841a3bc5ba30",
+      "url": "https://www.archives.gov/preservation/holdings-maintenance/bound"
+    },
+    {
+      "authority": "National Archives",
+      "jurisdiction": "US",
+      "publisher": "National Archives",
+      "sha256": "49b447ef179daaa94be56aee303d1ff7e9ee7e4e153c5c6dd6a1be71d89250cd",
+      "url": "https://www.archives.gov/publications/prologue/2015/summer/preserving-books.html"
+    }
+  ],
+  "specialty": "librarian",
+  "status": "research_only_no_robot_execution",
+  "version": "0.1-0a9e60643ad5"
+}

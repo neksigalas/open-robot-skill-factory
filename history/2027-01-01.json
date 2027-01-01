@@ -1,0 +1,51 @@
+{
+  "as_of": "2027-01-01T06:46:07+00:00",
+  "measurement_scope": "private cloud research pipeline; public reference data only",
+  "specialties_with_published_research": 4,
+  "research_notes": 12,
+  "ai_reviewed_candidates_not_certified": 0,
+  "independent_publisher_labels": 12,
+  "source_pages": 18,
+  "rejected_proposals_latest_per_specialty": 10,
+  "real_robot_execution": false,
+  "specialties": [
+    {
+      "specialty": "cook",
+      "research_notes": 4,
+      "ai_reviewed_candidates_not_certified": 0,
+      "rejected_last_run": 3,
+      "last_checked": "2027-01-01T06:22:11+00:00",
+      "version": "0.1-d1446d37a327",
+      "ai_stage": "completed"
+    },
+    {
+      "specialty": "gardener",
+      "research_notes": 2,
+      "ai_reviewed_candidates_not_certified": 0,
+      "rejected_last_run": 1,
+      "last_checked": "2027-01-01T06:37:22+00:00",
+      "version": "0.1-7f71645194f6",
+      "ai_stage": "completed"
+    },
+    {
+      "specialty": "librarian",
+      "research_notes": 3,
+      "ai_reviewed_candidates_not_certified": 0,
+      "rejected_last_run": 3,
+      "last_checked": "2027-01-01T06:45:01+00:00",
+      "version": "0.1-0a9e60643ad5",
+      "ai_stage": "completed"
+    },
+    {
+      "specialty": "recycling-sorter",
+      "research_notes": 3,
+      "ai_reviewed_candidates_not_certified": 0,
+      "rejected_last_run": 3,
+      "last_checked": "2027-01-01T06:45:42+00:00",
+      "version": "0.1-9b2442ca3346",
+      "ai_stage": "completed"
+    }
+  ],
+  "software_tests_passed": 10,
+  "software_tests_total": 10
+}

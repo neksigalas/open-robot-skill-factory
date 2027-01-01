@@ -1,0 +1,26 @@
+{
+  "ai_candidate_notes": 0,
+  "ai_stage": "completed",
+  "changed": true,
+  "last_checked": "2027-01-01T06:45:42+00:00",
+  "publisher_count": 4,
+  "rejected": [
+    {
+      "id": "ai-0",
+      "reason": "Semantic critic did not establish support"
+    },
+    {
+      "id": "ai-1",
+      "reason": "Semantic critic did not establish support"
+    },
+    {
+      "id": "ai-1ace20913973",
+      "reason": "Final release gate rejected normative wording and subject mismatch: source concerns recyclable items, not the bin itself."
+    }
+  ],
+  "release_gate_checked": "2027-01-01T06:46:00+00:00",
+  "source_count": 5,
+  "unavailable_sources": [],
+  "verified_rule_notes": 3,
+  "version": "0.1-9b2442ca3346"
+}
