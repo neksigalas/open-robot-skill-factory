@@ -5,3 +5,5 @@
 - [Last run](library/cook/last-run.json): check time and rejected proposals.
 - [Metrics](metrics.json): measured growth, not claims of robot performance.
 - [Schema](schema/skill-registry-v0.1.json): registry structure.
+- [Gardener research registry](library/gardener/skills.json): research about garden soil moisture and plant water availability.
+- [Gardener scope](library/gardener/SKILL.md) and [last run](library/gardener/last-run.json).

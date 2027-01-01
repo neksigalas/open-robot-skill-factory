@@ -1,0 +1,26 @@
+{
+  "ai_candidate_notes": 0,
+  "ai_stage": "completed",
+  "changed": true,
+  "last_checked": "2027-01-01T06:37:22+00:00",
+  "publisher_count": 3,
+  "rejected": [
+    {
+      "id": "ai-0",
+      "reason": "Invalid or unsupported proposal format"
+    }
+  ],
+  "source_count": 5,
+  "unavailable_sources": [
+    {
+      "error": "robots unavailable or disallows access",
+      "url": "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/mulching-for-soil-and-garden-health"
+    },
+    {
+      "error": "robots unavailable or disallows access",
+      "url": "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/watering-the-vegetable-garden"
+    }
+  ],
+  "verified_rule_notes": 2,
+  "version": "0.1-7f71645194f6"
+}

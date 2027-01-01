@@ -1,0 +1,188 @@
+{
+  "ai_candidates": [],
+  "ai_stage": "completed",
+  "executable": false,
+  "jurisdiction": "General garden research; site-specific climate and species vary. No physical control, chemical application or quantities.",
+  "notes": [
+    {
+      "executable": false,
+      "id": "mulch-moisture",
+      "limits": "No physical control, no verified execution, no region-specific numerical guidance.",
+      "note": "Soil covering can help limit water loss and retain moisture in garden beds.",
+      "review": "rule_corroborated",
+      "source_evidence": [
+        {
+          "authority": "Penn State Extension",
+          "id": "8d1fd8ca6f030175",
+          "jurisdiction": "US",
+          "publisher": "Penn State Extension",
+          "source_sha256": "164edff9f8a59a73f089c090f8a48d3cc3373bcb09ea5b96e2724460df262d38",
+          "support_block_ids": [
+            "a8187b06bfe36805",
+            "8b0c76625e32b05b",
+            "88279cf020965f4e"
+          ],
+          "url": "https://extension.psu.edu/mulch-a-survey-of-available-options"
+        },
+        {
+          "authority": "University of Maryland Extension",
+          "id": "dfd66ecd43f28467",
+          "jurisdiction": "US",
+          "publisher": "UMD Extension",
+          "source_sha256": "3973519a137d85c0397304ba053267d1b1e01dc0fce918f834c4a8a5a7356222",
+          "support_block_ids": [
+            "877cffdd73861f29",
+            "9411c2f42d3c704b",
+            "5b3e682a7286305f"
+          ],
+          "url": "https://extension.umd.edu/resource/home-landscape-best-management-practices"
+        },
+        {
+          "authority": "Oregon State University Extension",
+          "id": "ead07e4292f3f39a",
+          "jurisdiction": "US",
+          "publisher": "OSU Extension",
+          "source_sha256": "3fd3e464cb72e3478ab48208694ab52ebe5a602cfa9dfacda3fd8902db1c599c",
+          "support_block_ids": [
+            "3747b5a2af5f0a75",
+            "1a46f80ae60f662a",
+            "bb7e6e43c7b1499c"
+          ],
+          "url": "https://extension.oregonstate.edu/catalog/em-9125-conserving-water-your-yard-garden"
+        },
+        {
+          "authority": "Oregon State University Extension",
+          "id": "a8297ffa67147b0f",
+          "jurisdiction": "US",
+          "publisher": "OSU Extension",
+          "source_sha256": "1d3da59f5af08412a6c29e699285c5e660002a22f8ce9c5af7c0ca857d7edf2e",
+          "support_block_ids": [
+            "433744defbce4c61",
+            "ce48b8effa6208f6",
+            "11816d1927e8f4f9"
+          ],
+          "url": "https://extension.oregonstate.edu/imported-publication/watering-basics"
+        }
+      ],
+      "status": "research_only_no_robot_execution",
+      "title": "Mulch and soil moisture"
+    },
+    {
+      "executable": false,
+      "id": "root-zone-moisture",
+      "limits": "No physical control, no verified execution, no region-specific numerical guidance.",
+      "note": "Plant water availability depends on moisture around roots, not merely a wet surface.",
+      "review": "rule_corroborated",
+      "source_evidence": [
+        {
+          "authority": "Penn State Extension",
+          "id": "92a81c693f73ae01",
+          "jurisdiction": "US",
+          "publisher": "Penn State Extension",
+          "source_sha256": "164edff9f8a59a73f089c090f8a48d3cc3373bcb09ea5b96e2724460df262d38",
+          "support_block_ids": [
+            "b955fdbd97b04d75",
+            "db8bd75af102aeae",
+            "1b4b22b0bc7a3af0"
+          ],
+          "url": "https://extension.psu.edu/mulch-a-survey-of-available-options"
+        },
+        {
+          "authority": "Penn State Extension",
+          "id": "71c1ae4c41fd9534",
+          "jurisdiction": "US",
+          "publisher": "Penn State Extension",
+          "source_sha256": "d9718a79fe35dc8eebaf6b02f55e1478895dde46c7aba68d5110d027fa0485de",
+          "support_block_ids": [
+            "4e2e328fa604eb3a",
+            "9c91909946a73b2a",
+            "d9a25740d93ccbe0"
+          ],
+          "url": "https://extension.psu.edu/garden-myths-watering"
+        },
+        {
+          "authority": "University of Maryland Extension",
+          "id": "35a62da44fe21ce4",
+          "jurisdiction": "US",
+          "publisher": "UMD Extension",
+          "source_sha256": "3973519a137d85c0397304ba053267d1b1e01dc0fce918f834c4a8a5a7356222",
+          "support_block_ids": [
+            "6967f70f4b9faa39",
+            "d87d0a168d562a20",
+            "877cffdd73861f29"
+          ],
+          "url": "https://extension.umd.edu/resource/home-landscape-best-management-practices"
+        },
+        {
+          "authority": "Oregon State University Extension",
+          "id": "52775f28c91fc8b4",
+          "jurisdiction": "US",
+          "publisher": "OSU Extension",
+          "source_sha256": "3fd3e464cb72e3478ab48208694ab52ebe5a602cfa9dfacda3fd8902db1c599c",
+          "support_block_ids": [
+            "7484136bf8ca0ff4",
+            "0b100265a3f4a09e",
+            "926021cc8da2f8cd"
+          ],
+          "url": "https://extension.oregonstate.edu/catalog/em-9125-conserving-water-your-yard-garden"
+        },
+        {
+          "authority": "Oregon State University Extension",
+          "id": "f90bfea7be2a49ff",
+          "jurisdiction": "US",
+          "publisher": "OSU Extension",
+          "source_sha256": "1d3da59f5af08412a6c29e699285c5e660002a22f8ce9c5af7c0ca857d7edf2e",
+          "support_block_ids": [
+            "1a73518465e2f299",
+            "214cca29cd95e69c",
+            "28d3091e709345a3"
+          ],
+          "url": "https://extension.oregonstate.edu/imported-publication/watering-basics"
+        }
+      ],
+      "status": "research_only_no_robot_execution",
+      "title": "Root-zone moisture"
+    }
+  ],
+  "schema_version": "0.1",
+  "sources": [
+    {
+      "authority": "Oregon State University Extension",
+      "jurisdiction": "US",
+      "publisher": "OSU Extension",
+      "sha256": "3fd3e464cb72e3478ab48208694ab52ebe5a602cfa9dfacda3fd8902db1c599c",
+      "url": "https://extension.oregonstate.edu/catalog/em-9125-conserving-water-your-yard-garden"
+    },
+    {
+      "authority": "Oregon State University Extension",
+      "jurisdiction": "US",
+      "publisher": "OSU Extension",
+      "sha256": "1d3da59f5af08412a6c29e699285c5e660002a22f8ce9c5af7c0ca857d7edf2e",
+      "url": "https://extension.oregonstate.edu/imported-publication/watering-basics"
+    },
+    {
+      "authority": "Penn State Extension",
+      "jurisdiction": "US",
+      "publisher": "Penn State Extension",
+      "sha256": "d9718a79fe35dc8eebaf6b02f55e1478895dde46c7aba68d5110d027fa0485de",
+      "url": "https://extension.psu.edu/garden-myths-watering"
+    },
+    {
+      "authority": "Penn State Extension",
+      "jurisdiction": "US",
+      "publisher": "Penn State Extension",
+      "sha256": "164edff9f8a59a73f089c090f8a48d3cc3373bcb09ea5b96e2724460df262d38",
+      "url": "https://extension.psu.edu/mulch-a-survey-of-available-options"
+    },
+    {
+      "authority": "University of Maryland Extension",
+      "jurisdiction": "US",
+      "publisher": "UMD Extension",
+      "sha256": "3973519a137d85c0397304ba053267d1b1e01dc0fce918f834c4a8a5a7356222",
+      "url": "https://extension.umd.edu/resource/home-landscape-best-management-practices"
+    }
+  ],
+  "specialty": "gardener",
+  "status": "research_only_no_robot_execution",
+  "version": "0.1-7f71645194f6"
+}
