@@ -9,7 +9,8 @@ Our goal is to make occupational knowledge discoverable, structured and continuo
 | Specialty | Research notes | Status |
 | --- | ---: | --- |
 | [Cook / culinary knowledge](library/cook/SKILL.md) | 4 | Initial research pilot |
-| [Gardener / garden research](library/gardener/SKILL.md) | 2 | Initial research pilot |
+| [Gardener / garden research](library/gardener/SKILL.md) | 6 | Initial research pilot |
+| [Document digitization / record preservation](library/document-digitization-clerk/SKILL.md) | 1 | Initial research pilot |
 | [Librarian / collection preservation](library/librarian/SKILL.md) | 3 | Initial research pilot |
 | [Recycling sorter / material research](library/recycling-sorter/SKILL.md) | 3 | Initial research pilot |
 
@@ -26,7 +27,7 @@ Examples of research topics in the pilot include kitchen hygiene, cross-contamin
 
 ## Growth and transparency
 
-The project aims to expand across occupations and track meaningful growth: specialties with released content, distinct evidence-linked notes, independently labeled publishers, reviewed proposals, rejected proposals, freshness and successful updates. A queued occupation is not a completed skill. Candidate content is not verified physical performance.
+The first depth milestone is 1,000 distinct evidence-backed reference notes per specialty, progressing toward several thousand. This is a target, not a current claim. The project aims to expand across occupations and track meaningful growth: specialties with released content, distinct evidence-linked notes, independently labeled publishers, reviewed proposals, rejected proposals, freshness and successful updates. A queued occupation is not a completed skill. Candidate content is not verified physical performance.
 
 The initial benchmark (2027-01-01) ran in a separate research environment: 4 rule-corroborated notes, 4 source pages and 2 publishers; 3 AI proposals rejected, none accepted. Eight software tests passed. This is a pilot, not a fully autonomous professional skill factory yet. Automated publication is being established.
 
