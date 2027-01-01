@@ -6,6 +6,43 @@
   "notes": [
     {
       "executable": false,
+      "id": "mulch-erosion",
+      "limits": "No physical control, no verified execution, no region-specific numerical guidance.",
+      "note": "Soil coverings such as mulch may help reduce surface erosion.",
+      "review": "rule_corroborated",
+      "source_evidence": [
+        {
+          "authority": "Penn State Extension",
+          "id": "2e8a7c3cae2b43f4",
+          "jurisdiction": "US",
+          "publisher": "Penn State Extension",
+          "source_sha256": "164edff9f8a59a73f089c090f8a48d3cc3373bcb09ea5b96e2724460df262d38",
+          "support_block_ids": [
+            "7b920fec24c53821",
+            "6cb4e1cf9003b3c5",
+            "1bc98fa63b0743bd"
+          ],
+          "url": "https://extension.psu.edu/mulch-a-survey-of-available-options"
+        },
+        {
+          "authority": "University of Maryland Extension",
+          "id": "dfd66ecd43f28467",
+          "jurisdiction": "US",
+          "publisher": "UMD Extension",
+          "source_sha256": "3973519a137d85c0397304ba053267d1b1e01dc0fce918f834c4a8a5a7356222",
+          "support_block_ids": [
+            "877cffdd73861f29",
+            "9411c2f42d3c704b",
+            "5b3e682a7286305f"
+          ],
+          "url": "https://extension.umd.edu/resource/home-landscape-best-management-practices"
+        }
+      ],
+      "status": "research_only_no_robot_execution",
+      "title": "Mulch and erosion"
+    },
+    {
+      "executable": false,
       "id": "mulch-moisture",
       "limits": "No physical control, no verified execution, no region-specific numerical guidance.",
       "note": "Soil covering can help limit water loss and retain moisture in garden beds.",
@@ -66,6 +103,143 @@
       ],
       "status": "research_only_no_robot_execution",
       "title": "Mulch and soil moisture"
+    },
+    {
+      "executable": false,
+      "id": "mulch-soil-temperature",
+      "limits": "No physical control, no verified execution, no region-specific numerical guidance.",
+      "note": "Mulch can buffer changes in soil temperature over time.",
+      "review": "rule_corroborated",
+      "source_evidence": [
+        {
+          "authority": "Penn State Extension",
+          "id": "8d1fd8ca6f030175",
+          "jurisdiction": "US",
+          "publisher": "Penn State Extension",
+          "source_sha256": "164edff9f8a59a73f089c090f8a48d3cc3373bcb09ea5b96e2724460df262d38",
+          "support_block_ids": [
+            "a8187b06bfe36805",
+            "8b0c76625e32b05b",
+            "88279cf020965f4e"
+          ],
+          "url": "https://extension.psu.edu/mulch-a-survey-of-available-options"
+        },
+        {
+          "authority": "University of Maryland Extension",
+          "id": "dfd66ecd43f28467",
+          "jurisdiction": "US",
+          "publisher": "UMD Extension",
+          "source_sha256": "3973519a137d85c0397304ba053267d1b1e01dc0fce918f834c4a8a5a7356222",
+          "support_block_ids": [
+            "877cffdd73861f29",
+            "9411c2f42d3c704b",
+            "5b3e682a7286305f"
+          ],
+          "url": "https://extension.umd.edu/resource/home-landscape-best-management-practices"
+        },
+        {
+          "authority": "Oregon State University Extension",
+          "id": "ead07e4292f3f39a",
+          "jurisdiction": "US",
+          "publisher": "OSU Extension",
+          "source_sha256": "3fd3e464cb72e3478ab48208694ab52ebe5a602cfa9dfacda3fd8902db1c599c",
+          "support_block_ids": [
+            "3747b5a2af5f0a75",
+            "1a46f80ae60f662a",
+            "bb7e6e43c7b1499c"
+          ],
+          "url": "https://extension.oregonstate.edu/catalog/em-9125-conserving-water-your-yard-garden"
+        }
+      ],
+      "status": "research_only_no_robot_execution",
+      "title": "Mulch and soil temperature"
+    },
+    {
+      "executable": false,
+      "id": "mulch-weed-suppression",
+      "limits": "No physical control, no verified execution, no region-specific numerical guidance.",
+      "note": "Covering garden soil with mulch can reduce weed growth.",
+      "review": "rule_corroborated",
+      "source_evidence": [
+        {
+          "authority": "Penn State Extension",
+          "id": "8d1fd8ca6f030175",
+          "jurisdiction": "US",
+          "publisher": "Penn State Extension",
+          "source_sha256": "164edff9f8a59a73f089c090f8a48d3cc3373bcb09ea5b96e2724460df262d38",
+          "support_block_ids": [
+            "a8187b06bfe36805",
+            "8b0c76625e32b05b",
+            "88279cf020965f4e"
+          ],
+          "url": "https://extension.psu.edu/mulch-a-survey-of-available-options"
+        },
+        {
+          "authority": "University of Maryland Extension",
+          "id": "dfd66ecd43f28467",
+          "jurisdiction": "US",
+          "publisher": "UMD Extension",
+          "source_sha256": "3973519a137d85c0397304ba053267d1b1e01dc0fce918f834c4a8a5a7356222",
+          "support_block_ids": [
+            "877cffdd73861f29",
+            "9411c2f42d3c704b",
+            "5b3e682a7286305f"
+          ],
+          "url": "https://extension.umd.edu/resource/home-landscape-best-management-practices"
+        },
+        {
+          "authority": "Oregon State University Extension",
+          "id": "ead07e4292f3f39a",
+          "jurisdiction": "US",
+          "publisher": "OSU Extension",
+          "source_sha256": "3fd3e464cb72e3478ab48208694ab52ebe5a602cfa9dfacda3fd8902db1c599c",
+          "support_block_ids": [
+            "3747b5a2af5f0a75",
+            "1a46f80ae60f662a",
+            "bb7e6e43c7b1499c"
+          ],
+          "url": "https://extension.oregonstate.edu/catalog/em-9125-conserving-water-your-yard-garden"
+        }
+      ],
+      "status": "research_only_no_robot_execution",
+      "title": "Mulch and weeds"
+    },
+    {
+      "executable": false,
+      "id": "organic-mulch-decomposition",
+      "limits": "No physical control, no verified execution, no region-specific numerical guidance.",
+      "note": "Organic mulches contribute to soil organic matter as they break down.",
+      "review": "rule_corroborated",
+      "source_evidence": [
+        {
+          "authority": "Penn State Extension",
+          "id": "8d1fd8ca6f030175",
+          "jurisdiction": "US",
+          "publisher": "Penn State Extension",
+          "source_sha256": "164edff9f8a59a73f089c090f8a48d3cc3373bcb09ea5b96e2724460df262d38",
+          "support_block_ids": [
+            "a8187b06bfe36805",
+            "8b0c76625e32b05b",
+            "88279cf020965f4e"
+          ],
+          "url": "https://extension.psu.edu/mulch-a-survey-of-available-options"
+        },
+        {
+          "authority": "Oregon State University Extension",
+          "id": "25427366ad797be5",
+          "jurisdiction": "US",
+          "publisher": "OSU Extension",
+          "source_sha256": "3fd3e464cb72e3478ab48208694ab52ebe5a602cfa9dfacda3fd8902db1c599c",
+          "support_block_ids": [
+            "bb7e6e43c7b1499c",
+            "fb32b7db3afaa5e4",
+            "f9415fe2949a5af3"
+          ],
+          "url": "https://extension.oregonstate.edu/catalog/em-9125-conserving-water-your-yard-garden"
+        }
+      ],
+      "status": "research_only_no_robot_execution",
+      "title": "Decomposing organic mulch"
     },
     {
       "executable": false,
@@ -184,5 +358,5 @@
   ],
   "specialty": "gardener",
   "status": "research_only_no_robot_execution",
-  "version": "0.1-7f71645194f6"
+  "version": "0.1-514249bb1518"
 }
