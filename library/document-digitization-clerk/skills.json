@@ -1,0 +1,124 @@
+{
+  "ai_candidates": [],
+  "ai_stage": "completed",
+  "executable": false,
+  "jurisdiction": "US institutional examples; organizational rules, copyright, access and privacy vary. Research only.",
+  "notes": [
+    {
+      "executable": false,
+      "id": "backup-redundancy",
+      "limits": "No physical control, no verified execution, no region-specific numerical guidance.",
+      "note": "Preservation of digital collections benefits from redundant copies in managed storage.",
+      "review": "rule_corroborated",
+      "source_evidence": [
+        {
+          "authority": "US National Archives",
+          "id": "15ad4daaa69d6114",
+          "jurisdiction": "US",
+          "publisher": "US National Archives",
+          "source_sha256": "8bb9635b5fda3402ebd005da202908008f9033b45a6bfeb059f584cf85a87014",
+          "support_block_ids": [
+            "d18b46765fa0b262",
+            "422c7db7b4058034",
+            "758c62318189a8d0"
+          ],
+          "url": "https://records-express.blogs.archives.gov/2023/07/24/key-takeaways-from-the-nara-digitizing-permanent-records-webinar/"
+        },
+        {
+          "authority": "US National Archives",
+          "id": "e5521407f29bad28",
+          "jurisdiction": "US",
+          "publisher": "US National Archives",
+          "source_sha256": "f550020eefaf978e059327c1a7fbc3d09baffea76ef4047c3f61c580d398113b",
+          "support_block_ids": [
+            "78a577265fc1d73b",
+            "9db907a6ac7153b0",
+            "254e08571ca1d1bc"
+          ],
+          "url": "https://records-express.blogs.archives.gov/2023/05/25/digitizing-records-documentation/"
+        },
+        {
+          "authority": "Library of Congress",
+          "id": "e60551294d70c345",
+          "jurisdiction": "US",
+          "publisher": "Library of Congress",
+          "source_sha256": "0cd6ba71f3a4ecd589537218dc301529b6b9902c0376876400693d8c21bdd1db",
+          "support_block_ids": [
+            "f8f334f29f7285a0",
+            "e2b78639c554778c"
+          ],
+          "url": "https://blogs.loc.gov/thesignal/2011/09/b-is-for-bit-preservation/"
+        },
+        {
+          "authority": "Library of Congress",
+          "id": "549b0a407b1011c3",
+          "jurisdiction": "US",
+          "publisher": "Library of Congress",
+          "source_sha256": "76c77fe283c865b302ca40f84e87a689c48759d08d45734724426050fc6ce8b7",
+          "support_block_ids": [
+            "9734a46ac24d4f4a",
+            "475aacff10443f6b",
+            "62931bba702174e7"
+          ],
+          "url": "https://blogs.loc.gov/thesignal/2011/10/four-easy-tips-for-preserving-your-digital-photographs/"
+        },
+        {
+          "authority": "Library of Congress",
+          "id": "9dbf47921ad17119",
+          "jurisdiction": "US",
+          "publisher": "Library of Congress",
+          "source_sha256": "ca36f10ca4dd7187388bf439744a01af8816a57cf491f2f560f3eb550d2751b4",
+          "support_block_ids": [
+            "c463289b49ec60b6",
+            "8d3680f20348fb51",
+            "af070c1da1189c5c"
+          ],
+          "url": "https://blogs.loc.gov/thesignal/2014/03/personal-digital-archiving-the-basics-of-scanning/"
+        }
+      ],
+      "status": "research_only_no_robot_execution",
+      "title": "Preservation redundancy"
+    }
+  ],
+  "schema_version": "0.1",
+  "sources": [
+    {
+      "authority": "Library of Congress",
+      "jurisdiction": "US",
+      "publisher": "Library of Congress",
+      "sha256": "0cd6ba71f3a4ecd589537218dc301529b6b9902c0376876400693d8c21bdd1db",
+      "url": "https://blogs.loc.gov/thesignal/2011/09/b-is-for-bit-preservation/"
+    },
+    {
+      "authority": "Library of Congress",
+      "jurisdiction": "US",
+      "publisher": "Library of Congress",
+      "sha256": "76c77fe283c865b302ca40f84e87a689c48759d08d45734724426050fc6ce8b7",
+      "url": "https://blogs.loc.gov/thesignal/2011/10/four-easy-tips-for-preserving-your-digital-photographs/"
+    },
+    {
+      "authority": "Library of Congress",
+      "jurisdiction": "US",
+      "publisher": "Library of Congress",
+      "sha256": "ca36f10ca4dd7187388bf439744a01af8816a57cf491f2f560f3eb550d2751b4",
+      "url": "https://blogs.loc.gov/thesignal/2014/03/personal-digital-archiving-the-basics-of-scanning/"
+    },
+    {
+      "authority": "US National Archives",
+      "jurisdiction": "US",
+      "publisher": "US National Archives",
+      "sha256": "f550020eefaf978e059327c1a7fbc3d09baffea76ef4047c3f61c580d398113b",
+      "url": "https://records-express.blogs.archives.gov/2023/05/25/digitizing-records-documentation/"
+    },
+    {
+      "authority": "US National Archives",
+      "jurisdiction": "US",
+      "publisher": "US National Archives",
+      "sha256": "8bb9635b5fda3402ebd005da202908008f9033b45a6bfeb059f584cf85a87014",
+      "url": "https://records-express.blogs.archives.gov/2023/07/24/key-takeaways-from-the-nara-digitizing-permanent-records-webinar/"
+    }
+  ],
+  "specialty": "document-digitization-clerk",
+  "status": "research_only_no_robot_execution",
+  "version": "0.1-fc258e91ba18"
+}
