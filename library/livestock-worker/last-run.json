@@ -1,0 +1,26 @@
+{
+  "ai_candidate_notes": 0,
+  "ai_stage": "completed",
+  "changed": true,
+  "last_checked": "2027-01-02T10:20:23+00:00",
+  "publisher_count": 5,
+  "rejected": [
+    {
+      "id": "ai-0",
+      "reason": "Invalid or unsupported proposal format"
+    }
+  ],
+  "source_count": 7,
+  "unavailable_sources": [
+    {
+      "error": "robots unavailable or disallows access",
+      "url": "https://www.gov.scot/publications/code-practice-welfare-cattle/pages/6/"
+    },
+    {
+      "error": "robots unavailable or disallows access",
+      "url": "https://www.gov.scot/publications/code-practice-welfare-cattle/pages/7/"
+    }
+  ],
+  "verified_rule_notes": 12,
+  "version": "0.1-312d6fd66c3a"
+}
