@@ -12,3 +12,6 @@
 - [Daily metrics snapshots](history/): time-series baseline and growth.
 - [Document digitization research registry](library/document-digitization-clerk/skills.json): digital-collection preservation evidence.
 - [Document digitization scope](library/document-digitization-clerk/SKILL.md) and [last run](library/document-digitization-clerk/last-run.json).
+
+- [Warehouse worker research registry](library/warehouse-worker/skills.json): inventory reconciliation, receiving, stock location, and identification research.
+- [Warehouse scope](library/warehouse-worker/SKILL.md) and [last run](library/warehouse-worker/last-run.json).
