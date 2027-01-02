@@ -1,12 +1,12 @@
 {
-  "as_of": "2027-01-02T07:39:45+00:00",
+  "as_of": "2027-01-02T08:15:34+00:00",
   "measurement_scope": "private cloud research pipeline; public reference data only",
-  "specialties_with_published_research": 6,
-  "research_notes": 21,
+  "specialties_with_published_research": 7,
+  "research_notes": 28,
   "ai_reviewed_candidates_not_certified": 0,
-  "independent_publisher_labels": 20,
-  "source_pages": 31,
-  "rejected_proposals_latest_per_specialty": 18,
+  "independent_publisher_labels": 28,
+  "source_pages": 40,
+  "rejected_proposals_latest_per_specialty": 21,
   "real_robot_execution": false,
   "specialties": [
     {
@@ -65,6 +65,17 @@
       "depth_remaining": 997
     },
     {
+      "specialty": "strawberry-harvesting-worker",
+      "research_notes": 7,
+      "ai_reviewed_candidates_not_certified": 0,
+      "rejected_last_run": 3,
+      "last_checked": "2027-01-02T08:14:21+00:00",
+      "version": "0.1-93c5ada42e80",
+      "ai_stage": "completed",
+      "depth_target": 1000,
+      "depth_remaining": 993
+    },
+    {
       "specialty": "warehouse-worker",
       "research_notes": 4,
       "ai_reviewed_candidates_not_certified": 0,
@@ -76,22 +87,22 @@
       "depth_remaining": 996
     }
   ],
-  "software_tests_passed": 17,
-  "software_tests_total": 17,
+  "software_tests_passed": 31,
+  "software_tests_total": 31,
   "first_depth_milestone_per_specialty": 1000,
-  "queued_specialties_not_published": 847,
+  "queued_specialties_not_published": 846,
   "candidate_queue_titles_total": 849,
   "last_worker_run": {
-    "completed_at": "2027-01-02T07:38:46+00:00",
+    "completed_at": "2027-01-02T08:14:21+00:00",
     "status": "passed",
     "roles_checked": 1,
     "role_results_passed": 1
   },
   "comparison_prior_published_snapshot": {
-    "specialties": 5,
-    "research_notes": 17,
-    "source_pages": 23,
-    "publisher_labels": 13
+    "specialties": 6,
+    "research_notes": 21,
+    "source_pages": 31,
+    "publisher_labels": 20
   },
   "comparison_morning_baseline": {
     "specialties": 4,
