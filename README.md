@@ -13,6 +13,7 @@ Our goal is to make occupational knowledge discoverable, structured and continuo
 | [Document digitization / record preservation](library/document-digitization-clerk/SKILL.md) | 1 | Initial research pilot |
 | [Librarian / collection preservation](library/librarian/SKILL.md) | 3 | Initial research pilot |
 | [Recycling sorter / material research](library/recycling-sorter/SKILL.md) | 3 | Initial research pilot |
+| [Warehouse worker / inventory research](library/warehouse-worker/SKILL.md) | 4 | Initial research pilot |
 
 Each machine-readable registry ([Cook](library/cook/skills.json), [Gardener](library/gardener/skills.json)) contains concise research notes, source URLs, publisher identities, jurisdiction, evidence identifiers and source hashes. Each last-run report ([Cook](library/cook/last-run.json), [Gardener](library/gardener/last-run.json)) records the check timestamp, accepted and rejected candidates, and unavailable sources. See [metrics.json](metrics.json) for the current totals, and [dated snapshots](history/) and [schema](schema/skill-registry-v0.1.json) for the data structure.
 
@@ -23,11 +24,11 @@ Each machine-readable registry ([Cook](library/cook/skills.json), [Gardener](lib
 - Recheck the underlying source and its jurisdiction before relying on it.
 - Treat all records as research references. Every record is marked non-executable. Physical robotic execution requires separate validation, appropriate equipment, supervision and an independent safety case.
 
-Examples of research topics in the pilot include kitchen hygiene, cross-contamination, cooking verification and cold storage. The library does not provide operational robot instructions.
+Examples of research topics in the pilot include kitchen hygiene, cross-contamination, cooking verification, cold storage, receiving checks and inventory record reconciliation. The library does not provide operational robot instructions.
 
 ## Growth and transparency
 
-The first depth milestone is 1,000 distinct evidence-backed reference notes per specialty, progressing toward several thousand. This is a target, not a current claim. The project aims to expand across occupations and track meaningful growth: specialties with released content, distinct evidence-linked notes, independently labeled publishers, reviewed proposals, rejected proposals, freshness and successful updates. A queued occupation is not a completed skill. Candidate content is not verified physical performance.
+The first depth milestone is 1,000 distinct evidence-backed reference notes per specialty, progressing toward several thousand. This is a target, not a current claim. The project aims to expand across occupations and track meaningful growth: specialties with released content, distinct evidence-linked notes, independently labeled publishers, reviewed proposals, rejected proposals, freshness and successful updates. A queued occupation is not a completed skill. Candidate content is not verified physical performance. The private candidate occupation queue now includes 849 titles, of which 847 remain unpublished; these are not knowledge records or validated robot capabilities. This service uses the ESCO classification of the European Commission (adapted occupation selection; see [ESCO](https://esco.ec.europa.eu/)).
 
 The initial benchmark (2027-01-01) ran in a separate research environment: 4 rule-corroborated notes, 4 source pages and 2 publishers; 3 AI proposals rejected, none accepted. Eight software tests passed. This is a pilot, not a fully autonomous professional skill factory yet. Automated publication is being established.
 
