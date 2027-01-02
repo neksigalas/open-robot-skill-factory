@@ -1,0 +1,383 @@
+{
+  "ai_candidates": [],
+  "ai_stage": "completed",
+  "executable": false,
+  "jurisdiction": "General horticultural research; specific cultivar, climate, market grade and jurisdiction must be independently assessed.",
+  "notes": [
+    {
+      "executable": false,
+      "id": "cultivar-color-variation",
+      "limits": "No physical control, no verified execution, no region-specific numerical guidance.",
+      "note": "The red shade associated with strawberry ripeness can vary among cultivars.",
+      "review": "rule_corroborated",
+      "source_evidence": [
+        {
+          "authority": "Iowa State University Extension",
+          "id": "68f2e3bfdd7df791",
+          "jurisdiction": "Iowa, US",
+          "publisher": "Iowa State University",
+          "source_sha256": "aba6108ebcaa48ae7004081f3f0531c0808dfc59866e7487e87d7f1e4040649b",
+          "support_block_ids": [
+            "e8b8216938384703",
+            "56e31d53271b7900"
+          ],
+          "url": "https://yardandgarden.extension.iastate.edu/faq/when-should-strawberries-be-harvested"
+        },
+        {
+          "authority": "NC Cooperative Extension",
+          "id": "a8d5c611ec34e1bf",
+          "jurisdiction": "North Carolina, US",
+          "publisher": "North Carolina State University",
+          "source_sha256": "06e7778628ffc8fa7869f3f15d47b1d20a115a1d4ad967337e2d6feafd3d291d",
+          "support_block_ids": [
+            "0ec7e5a9f7f3ccbe",
+            "2cc3a520c8fbe9a8",
+            "89ec26b71908f627"
+          ],
+          "url": "https://richmond.ces.ncsu.edu/postharvest-produce-guide-strawberries-o/"
+        }
+      ],
+      "status": "research_only_no_robot_execution",
+      "title": "Cultivar-specific mature color"
+    },
+    {
+      "executable": false,
+      "id": "decay-sorting",
+      "limits": "No physical control, no verified execution, no region-specific numerical guidance.",
+      "note": "Visible decay or spoiled strawberry fruit is a criterion for exclusion during harvest sorting.",
+      "review": "rule_corroborated",
+      "source_evidence": [
+        {
+          "authority": "UC Statewide IPM",
+          "id": "e3973c17c3895658",
+          "jurisdiction": "California, US",
+          "publisher": "University of California Agriculture and Natural Resources",
+          "source_sha256": "cebf47cbeaf4bfc7f5cbd047c176e2b703cb3bb5483d087feb3b97bdf6883435",
+          "support_block_ids": [
+            "04cecbe12d42cf20",
+            "7b82c43470e05fe2"
+          ],
+          "url": "https://ipm.ucanr.edu/home-and-landscape/harvesting-strawberries/"
+        },
+        {
+          "authority": "Penn State Extension",
+          "id": "4c8bb426981f1064",
+          "jurisdiction": "Pennsylvania, US",
+          "publisher": "Pennsylvania State University",
+          "source_sha256": "0ba20f84d4d6613f15b0b26474ed3f8991901a1d90d0c59da612c650c58bddb3",
+          "support_block_ids": [
+            "2056017700b2ab4f",
+            "38a3b5af3c3ec547",
+            "73823bd17cd26308"
+          ],
+          "url": "https://extension.psu.edu/post-harvest-berry-handling"
+        }
+      ],
+      "status": "research_only_no_robot_execution",
+      "title": "Decay as a sorting criterion"
+    },
+    {
+      "executable": false,
+      "id": "market-grading",
+      "limits": "No physical control, no verified execution, no region-specific numerical guidance.",
+      "note": "Commercial strawberry harvesting can incorporate sorting or grading for market quality.",
+      "review": "rule_corroborated",
+      "source_evidence": [
+        {
+          "authority": "Department of Agriculture, Environment and Rural Affairs",
+          "id": "58289a9e846afacb",
+          "jurisdiction": "Northern Ireland",
+          "publisher": "DAERA Northern Ireland",
+          "source_sha256": "cb0e0dda405f1d10515326b559f08d72589aff045fb94aea7892326438c49f80",
+          "support_block_ids": [
+            "66dd53cf1ff5d30e",
+            "c8a9db6b92a3380d",
+            "253bc19b8fdff263"
+          ],
+          "url": "https://www.daera-ni.gov.uk/articles/field-strawberry-production"
+        },
+        {
+          "authority": "Rutgers Cooperative Extension",
+          "id": "ca67bc1de518387f",
+          "jurisdiction": "New Jersey, US",
+          "publisher": "Rutgers University",
+          "source_sha256": "dbd7d4dd6c808e29bd1af78ea7de0e435e5dbf07a2bd5e4908ce777108c714e8",
+          "support_block_ids": [
+            "6f5b1358ea7341cc",
+            "34453f86b21ab4a3",
+            "2a68a67db4cc70c2"
+          ],
+          "url": "https://extension.rutgers.edu/fs1258"
+        }
+      ],
+      "status": "research_only_no_robot_execution",
+      "title": "Market grading during harvest"
+    },
+    {
+      "executable": false,
+      "id": "overripe-softness",
+      "limits": "No physical control, no verified execution, no region-specific numerical guidance.",
+      "note": "Excessive softness is a possible physical indicator of overripe strawberries.",
+      "review": "rule_corroborated",
+      "source_evidence": [
+        {
+          "authority": "NC Cooperative Extension",
+          "id": "0d0da0b2777071d2",
+          "jurisdiction": "North Carolina, US",
+          "publisher": "North Carolina State University",
+          "source_sha256": "06e7778628ffc8fa7869f3f15d47b1d20a115a1d4ad967337e2d6feafd3d291d",
+          "support_block_ids": [
+            "65682fb859f642a1",
+            "c7c6f850d50b044b"
+          ],
+          "url": "https://richmond.ces.ncsu.edu/postharvest-produce-guide-strawberries-o/"
+        },
+        {
+          "authority": "UC Master Food Preserver Program",
+          "id": "ac05cc1f3816f121",
+          "jurisdiction": "California, US",
+          "publisher": "University of California Agriculture and Natural Resources",
+          "source_sha256": "f5be239de937f43b59145bf0dcc8cc12726a1daffdbaea7ef7b5d0b8d43c0fdf",
+          "support_block_ids": [
+            "ca23d9226eba5ee8",
+            "93ab22c01dfa8648",
+            "5d68a3cb82fd9e96"
+          ],
+          "url": "https://ucanr.edu/site/uc-master-food-preserver-program-orange-county/strawberries"
+        }
+      ],
+      "status": "research_only_no_robot_execution",
+      "title": "Overripe fruit softness"
+    },
+    {
+      "executable": false,
+      "id": "postharvest-cooling-quality",
+      "limits": "No physical control, no verified execution, no region-specific numerical guidance.",
+      "note": "Prompt cooling of harvested strawberries supports preservation of fruit quality.",
+      "review": "rule_corroborated",
+      "source_evidence": [
+        {
+          "authority": "USU Extension",
+          "id": "aa4bbeb4b88588bf",
+          "jurisdiction": "Utah, US",
+          "publisher": "Utah State University",
+          "source_sha256": "4910042d0a340c430f3ad91f5e3f9f45a65fa18fb3f2c2cbc80186c91e6871d6",
+          "support_block_ids": [
+            "ef0ec18735723f19",
+            "1a46040c9a2a2745",
+            "d7658ccdb11a3325"
+          ],
+          "url": "https://extension.usu.edu/yardandgarden/research/strawberries-in-the-garden"
+        },
+        {
+          "authority": "NC Cooperative Extension",
+          "id": "0d0da0b2777071d2",
+          "jurisdiction": "North Carolina, US",
+          "publisher": "North Carolina State University",
+          "source_sha256": "06e7778628ffc8fa7869f3f15d47b1d20a115a1d4ad967337e2d6feafd3d291d",
+          "support_block_ids": [
+            "65682fb859f642a1",
+            "c7c6f850d50b044b"
+          ],
+          "url": "https://richmond.ces.ncsu.edu/postharvest-produce-guide-strawberries-o/"
+        },
+        {
+          "authority": "UC Master Food Preserver Program",
+          "id": "1aa5d007634fa11b",
+          "jurisdiction": "California, US",
+          "publisher": "University of California Agriculture and Natural Resources",
+          "source_sha256": "f5be239de937f43b59145bf0dcc8cc12726a1daffdbaea7ef7b5d0b8d43c0fdf",
+          "support_block_ids": [
+            "16253539a9a1161f",
+            "928ef08b645771da",
+            "d0baa0a54035367d"
+          ],
+          "url": "https://ucanr.edu/site/uc-master-food-preserver-program-orange-county/strawberries"
+        }
+      ],
+      "status": "research_only_no_robot_execution",
+      "title": "Postharvest cooling and quality"
+    },
+    {
+      "executable": false,
+      "id": "red-surface-maturity",
+      "limits": "No physical control, no verified execution, no region-specific numerical guidance.",
+      "note": "Red surface coloration is a commonly used visual indicator of strawberry maturity.",
+      "review": "rule_corroborated",
+      "source_evidence": [
+        {
+          "authority": "Iowa State University Extension",
+          "id": "68f2e3bfdd7df791",
+          "jurisdiction": "Iowa, US",
+          "publisher": "Iowa State University",
+          "source_sha256": "aba6108ebcaa48ae7004081f3f0531c0808dfc59866e7487e87d7f1e4040649b",
+          "support_block_ids": [
+            "e8b8216938384703",
+            "56e31d53271b7900"
+          ],
+          "url": "https://yardandgarden.extension.iastate.edu/faq/when-should-strawberries-be-harvested"
+        },
+        {
+          "authority": "NC Cooperative Extension",
+          "id": "a8d5c611ec34e1bf",
+          "jurisdiction": "North Carolina, US",
+          "publisher": "North Carolina State University",
+          "source_sha256": "06e7778628ffc8fa7869f3f15d47b1d20a115a1d4ad967337e2d6feafd3d291d",
+          "support_block_ids": [
+            "0ec7e5a9f7f3ccbe",
+            "2cc3a520c8fbe9a8",
+            "89ec26b71908f627"
+          ],
+          "url": "https://richmond.ces.ncsu.edu/postharvest-produce-guide-strawberries-o/"
+        },
+        {
+          "authority": "UC Master Food Preserver Program",
+          "id": "ac05cc1f3816f121",
+          "jurisdiction": "California, US",
+          "publisher": "University of California Agriculture and Natural Resources",
+          "source_sha256": "f5be239de937f43b59145bf0dcc8cc12726a1daffdbaea7ef7b5d0b8d43c0fdf",
+          "support_block_ids": [
+            "ca23d9226eba5ee8",
+            "93ab22c01dfa8648",
+            "5d68a3cb82fd9e96"
+          ],
+          "url": "https://ucanr.edu/site/uc-master-food-preserver-program-orange-county/strawberries"
+        },
+        {
+          "authority": "Texas A&M AgriLife Extension",
+          "id": "be6471fa594308d5",
+          "jurisdiction": "Texas, US",
+          "publisher": "Texas A&M University",
+          "source_sha256": "0db847c8bb524be7d9cf15240c30389220cd9f56d02a5e9f9d861f62cfd68134",
+          "support_block_ids": [
+            "7e0e41c1b93bdf5a",
+            "aa48310593e6a0d7",
+            "2b05aa0a7a167fc1"
+          ],
+          "url": "https://mytexas.ag.tamu.edu/publications/growing-strawberries-in-texas-a-gardeners-guide-to-planting-growing-and-harvesting/"
+        }
+      ],
+      "status": "research_only_no_robot_execution",
+      "title": "Red surface as a maturity cue"
+    },
+    {
+      "executable": false,
+      "id": "ripe-fruit-fragility",
+      "limits": "No physical control, no verified execution, no region-specific numerical guidance.",
+      "note": "Ripe strawberries are susceptible to bruising during harvesting and handling.",
+      "review": "rule_corroborated",
+      "source_evidence": [
+        {
+          "authority": "USU Extension",
+          "id": "aa4bbeb4b88588bf",
+          "jurisdiction": "Utah, US",
+          "publisher": "Utah State University",
+          "source_sha256": "4910042d0a340c430f3ad91f5e3f9f45a65fa18fb3f2c2cbc80186c91e6871d6",
+          "support_block_ids": [
+            "ef0ec18735723f19",
+            "1a46040c9a2a2745",
+            "d7658ccdb11a3325"
+          ],
+          "url": "https://extension.usu.edu/yardandgarden/research/strawberries-in-the-garden"
+        },
+        {
+          "authority": "Department of Agriculture, Environment and Rural Affairs",
+          "id": "58289a9e846afacb",
+          "jurisdiction": "Northern Ireland",
+          "publisher": "DAERA Northern Ireland",
+          "source_sha256": "cb0e0dda405f1d10515326b559f08d72589aff045fb94aea7892326438c49f80",
+          "support_block_ids": [
+            "66dd53cf1ff5d30e",
+            "c8a9db6b92a3380d",
+            "253bc19b8fdff263"
+          ],
+          "url": "https://www.daera-ni.gov.uk/articles/field-strawberry-production"
+        },
+        {
+          "authority": "UC Master Food Preserver Program",
+          "id": "1aa5d007634fa11b",
+          "jurisdiction": "California, US",
+          "publisher": "University of California Agriculture and Natural Resources",
+          "source_sha256": "f5be239de937f43b59145bf0dcc8cc12726a1daffdbaea7ef7b5d0b8d43c0fdf",
+          "support_block_ids": [
+            "16253539a9a1161f",
+            "928ef08b645771da",
+            "d0baa0a54035367d"
+          ],
+          "url": "https://ucanr.edu/site/uc-master-food-preserver-program-orange-county/strawberries"
+        }
+      ],
+      "status": "research_only_no_robot_execution",
+      "title": "Ripe fruit fragility"
+    }
+  ],
+  "schema_version": "0.1",
+  "sources": [
+    {
+      "authority": "Penn State Extension",
+      "jurisdiction": "Pennsylvania, US",
+      "publisher": "Pennsylvania State University",
+      "sha256": "0ba20f84d4d6613f15b0b26474ed3f8991901a1d90d0c59da612c650c58bddb3",
+      "url": "https://extension.psu.edu/post-harvest-berry-handling"
+    },
+    {
+      "authority": "Rutgers Cooperative Extension",
+      "jurisdiction": "New Jersey, US",
+      "publisher": "Rutgers University",
+      "sha256": "dbd7d4dd6c808e29bd1af78ea7de0e435e5dbf07a2bd5e4908ce777108c714e8",
+      "url": "https://extension.rutgers.edu/fs1258"
+    },
+    {
+      "authority": "USU Extension",
+      "jurisdiction": "Utah, US",
+      "publisher": "Utah State University",
+      "sha256": "4910042d0a340c430f3ad91f5e3f9f45a65fa18fb3f2c2cbc80186c91e6871d6",
+      "url": "https://extension.usu.edu/yardandgarden/research/strawberries-in-the-garden"
+    },
+    {
+      "authority": "UC Statewide IPM",
+      "jurisdiction": "California, US",
+      "publisher": "University of California Agriculture and Natural Resources",
+      "sha256": "cebf47cbeaf4bfc7f5cbd047c176e2b703cb3bb5483d087feb3b97bdf6883435",
+      "url": "https://ipm.ucanr.edu/home-and-landscape/harvesting-strawberries/"
+    },
+    {
+      "authority": "Texas A&M AgriLife Extension",
+      "jurisdiction": "Texas, US",
+      "publisher": "Texas A&M University",
+      "sha256": "0db847c8bb524be7d9cf15240c30389220cd9f56d02a5e9f9d861f62cfd68134",
+      "url": "https://mytexas.ag.tamu.edu/publications/growing-strawberries-in-texas-a-gardeners-guide-to-planting-growing-and-harvesting/"
+    },
+    {
+      "authority": "NC Cooperative Extension",
+      "jurisdiction": "North Carolina, US",
+      "publisher": "North Carolina State University",
+      "sha256": "06e7778628ffc8fa7869f3f15d47b1d20a115a1d4ad967337e2d6feafd3d291d",
+      "url": "https://richmond.ces.ncsu.edu/postharvest-produce-guide-strawberries-o/"
+    },
+    {
+      "authority": "UC Master Food Preserver Program",
+      "jurisdiction": "California, US",
+      "publisher": "University of California Agriculture and Natural Resources",
+      "sha256": "f5be239de937f43b59145bf0dcc8cc12726a1daffdbaea7ef7b5d0b8d43c0fdf",
+      "url": "https://ucanr.edu/site/uc-master-food-preserver-program-orange-county/strawberries"
+    },
+    {
+      "authority": "Department of Agriculture, Environment and Rural Affairs",
+      "jurisdiction": "Northern Ireland",
+      "publisher": "DAERA Northern Ireland",
+      "sha256": "cb0e0dda405f1d10515326b559f08d72589aff045fb94aea7892326438c49f80",
+      "url": "https://www.daera-ni.gov.uk/articles/field-strawberry-production"
+    },
+    {
+      "authority": "Iowa State University Extension",
+      "jurisdiction": "Iowa, US",
+      "publisher": "Iowa State University",
+      "sha256": "aba6108ebcaa48ae7004081f3f0531c0808dfc59866e7487e87d7f1e4040649b",
+      "url": "https://yardandgarden.extension.iastate.edu/faq/when-should-strawberries-be-harvested"
+    }
+  ],
+  "specialty": "strawberry-harvesting-worker",
+  "status": "research_only_no_robot_execution",
+  "version": "0.1-93c5ada42e80"
+}
