@@ -15,3 +15,6 @@
 
 - [Warehouse worker research registry](library/warehouse-worker/skills.json): inventory reconciliation, receiving, stock location, and identification research.
 - [Warehouse scope](library/warehouse-worker/SKILL.md) and [last run](library/warehouse-worker/last-run.json).
+
+- [Strawberry harvesting worker registry](library/strawberry-harvesting-worker/skills.json): maturity, cultivar differences, fruit condition and market grading.
+- [Strawberry harvesting scope](library/strawberry-harvesting-worker/SKILL.md) and [last run](library/strawberry-harvesting-worker/last-run.json).
