@@ -1,0 +1,124 @@
+{
+  "as_of": "2027-01-02T09:13:41+00:00",
+  "measurement_scope": "private cloud research pipeline; public reference data only",
+  "specialties_with_published_research": 8,
+  "research_notes": 39,
+  "ai_reviewed_candidates_not_certified": 0,
+  "independent_publisher_labels": 35,
+  "source_pages": 49,
+  "rejected_proposals_latest_per_specialty": 24,
+  "real_robot_execution": false,
+  "specialties": [
+    {
+      "specialty": "cook",
+      "research_notes": 4,
+      "ai_reviewed_candidates_not_certified": 0,
+      "rejected_last_run": 3,
+      "last_checked": "2027-01-01T17:21:29+00:00",
+      "version": "0.1-d1446d37a327",
+      "ai_stage": "completed",
+      "depth_target": 1000,
+      "depth_remaining": 996
+    },
+    {
+      "specialty": "document-digitization-clerk",
+      "research_notes": 1,
+      "ai_reviewed_candidates_not_certified": 0,
+      "rejected_last_run": 4,
+      "last_checked": "2027-01-01T17:20:55+00:00",
+      "version": "0.1-fc258e91ba18",
+      "ai_stage": "completed",
+      "depth_target": 1000,
+      "depth_remaining": 999
+    },
+    {
+      "specialty": "floor-cleaning-worker",
+      "research_notes": 11,
+      "ai_reviewed_candidates_not_certified": 0,
+      "rejected_last_run": 3,
+      "last_checked": "2027-01-02T09:12:27+00:00",
+      "version": "0.1-547a4c5c6148",
+      "ai_stage": "completed",
+      "depth_target": 1000,
+      "depth_remaining": 989
+    },
+    {
+      "specialty": "gardener",
+      "research_notes": 6,
+      "ai_reviewed_candidates_not_certified": 0,
+      "rejected_last_run": 2,
+      "last_checked": "2027-01-01T17:21:57+00:00",
+      "version": "0.1-514249bb1518",
+      "ai_stage": "completed",
+      "depth_target": 1000,
+      "depth_remaining": 994
+    },
+    {
+      "specialty": "librarian",
+      "research_notes": 3,
+      "ai_reviewed_candidates_not_certified": 0,
+      "rejected_last_run": 3,
+      "last_checked": "2027-01-01T06:45:01+00:00",
+      "version": "0.1-0a9e60643ad5",
+      "ai_stage": "completed",
+      "depth_target": 1000,
+      "depth_remaining": 997
+    },
+    {
+      "specialty": "recycling-sorter",
+      "research_notes": 3,
+      "ai_reviewed_candidates_not_certified": 0,
+      "rejected_last_run": 3,
+      "last_checked": "2027-01-01T06:45:42+00:00",
+      "version": "0.1-9b2442ca3346",
+      "ai_stage": "completed",
+      "depth_target": 1000,
+      "depth_remaining": 997
+    },
+    {
+      "specialty": "strawberry-harvesting-worker",
+      "research_notes": 7,
+      "ai_reviewed_candidates_not_certified": 0,
+      "rejected_last_run": 3,
+      "last_checked": "2027-01-02T08:14:21+00:00",
+      "version": "0.1-93c5ada42e80",
+      "ai_stage": "completed",
+      "depth_target": 1000,
+      "depth_remaining": 993
+    },
+    {
+      "specialty": "warehouse-worker",
+      "research_notes": 4,
+      "ai_reviewed_candidates_not_certified": 0,
+      "rejected_last_run": 3,
+      "last_checked": "2027-01-02T07:38:46+00:00",
+      "version": "0.1-815ecb24ded6",
+      "ai_stage": "completed",
+      "depth_target": 1000,
+      "depth_remaining": 996
+    }
+  ],
+  "software_tests_passed": 31,
+  "software_tests_total": 31,
+  "first_depth_milestone_per_specialty": 1000,
+  "queued_specialties_not_published": 845,
+  "candidate_queue_titles_total": 849,
+  "last_worker_run": {
+    "completed_at": "2027-01-02T09:12:27+00:00",
+    "status": "passed",
+    "roles_checked": 1,
+    "role_results_passed": 1
+  },
+  "comparison_prior_published_snapshot": {
+    "specialties": 7,
+    "research_notes": 28,
+    "source_pages": 40,
+    "publisher_labels": 28
+  },
+  "comparison_morning_baseline": {
+    "specialties": 4,
+    "research_notes": 12,
+    "source_pages": 18,
+    "publisher_labels": 12
+  }
+}
