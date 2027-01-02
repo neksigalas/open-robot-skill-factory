@@ -1,0 +1,25 @@
+{
+  "ai_candidate_notes": 0,
+  "ai_stage": "completed",
+  "changed": true,
+  "last_checked": "2027-01-02T07:38:46+00:00",
+  "publisher_count": 7,
+  "rejected": [
+    {
+      "id": "ai-0",
+      "reason": "Proposal outside short declarative word budget"
+    },
+    {
+      "id": "ai-1",
+      "reason": "Semantic critic did not establish support"
+    },
+    {
+      "id": "ai-2",
+      "reason": "Proposal outside short declarative word budget"
+    }
+  ],
+  "source_count": 8,
+  "unavailable_sources": [],
+  "verified_rule_notes": 4,
+  "version": "0.1-815ecb24ded6"
+}
