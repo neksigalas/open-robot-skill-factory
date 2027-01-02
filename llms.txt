@@ -21,3 +21,6 @@
 
 - [Floor-cleaning worker registry](library/floor-cleaning-worker/skills.json): surface-specific routine care, floor condition, pedestrians and hazard recognition.
 - [Floor-cleaning scope](library/floor-cleaning-worker/SKILL.md) and [last run](library/floor-cleaning-worker/last-run.json).
+
+- [Livestock worker registry](library/livestock-worker/skills.json): cattle-focused water, housing, shelter, routine welfare observation and non-clinical husbandry references.
+- [Livestock scope](library/livestock-worker/SKILL.md) and [last run](library/livestock-worker/last-run.json).
