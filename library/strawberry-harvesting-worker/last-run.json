@@ -1,0 +1,25 @@
+{
+  "ai_candidate_notes": 0,
+  "ai_stage": "completed",
+  "changed": true,
+  "last_checked": "2027-01-02T08:14:21+00:00",
+  "publisher_count": 8,
+  "rejected": [
+    {
+      "id": "ai-0",
+      "reason": "Proposal outside short declarative word budget"
+    },
+    {
+      "id": "ai-1",
+      "reason": "Proposal outside short declarative word budget"
+    },
+    {
+      "id": "ai-2",
+      "reason": "Imperative or unsupported safety assurance"
+    }
+  ],
+  "source_count": 9,
+  "unavailable_sources": [],
+  "verified_rule_notes": 7,
+  "version": "0.1-93c5ada42e80"
+}
