@@ -1,0 +1,296 @@
+{
+  "ai_candidates": [],
+  "ai_stage": "completed",
+  "executable": false,
+  "jurisdiction": "International humanitarian logistics and US public inventories; examples vary by stock type and site. No executable handling.",
+  "notes": [
+    {
+      "executable": false,
+      "id": "barcode-inventory-identification",
+      "limits": "No physical control, no verified execution, no region-specific numerical guidance.",
+      "note": "Scannable barcodes can carry identifiers associated with stored or transported goods.",
+      "review": "rule_corroborated",
+      "source_evidence": [
+        {
+          "authority": "US Department of State",
+          "id": "4d29904e5fdff769",
+          "jurisdiction": "US",
+          "publisher": "US Department of State",
+          "source_sha256": "1b3ada8dd767c1093e2388e8eea7c13d215aa07f5fc105f0680b20d2977ce906",
+          "support_block_ids": [
+            "5989571d8cdcaabd",
+            "62392fc843e9638f",
+            "2f8ab8ca82093083"
+          ],
+          "url": "https://fam.state.gov/fam/14FAH01/14FAH010610.html"
+        },
+        {
+          "authority": "US Department of State",
+          "id": "b9db8c267f306c30",
+          "jurisdiction": "US",
+          "publisher": "US Department of State",
+          "source_sha256": "0d6552c81df085ebd1cc20674ae99ab9a25e3553a8d3d5cbacdf49a7d5ae2f80",
+          "support_block_ids": [
+            "fe7bb8b28cd4dd26",
+            "8b25569691812d3b",
+            "a8de0057f3d07a86"
+          ],
+          "url": "https://fam.state.gov/fam/14fah01/14fah010310.html"
+        },
+        {
+          "authority": "GS1 standards body",
+          "id": "33e29a09aac8c4cd",
+          "jurisdiction": "International",
+          "publisher": "GS1",
+          "source_sha256": "4ffe60170ae0517008aaf7631d260d5110c16b7c249c1d84ec8a8054ffc694fe",
+          "support_block_ids": [
+            "4aef015820c6d29a",
+            "a1b70e55f8171031",
+            "5a5e725cc4095d33"
+          ],
+          "url": "https://support.gs1.org/support/solutions/articles/43000734289-what-is-a-logistics-unit-and-how-is-it-identified-"
+        }
+      ],
+      "status": "research_only_no_robot_execution",
+      "title": "Barcode-based identification"
+    },
+    {
+      "executable": false,
+      "id": "physical-count-record-reconciliation",
+      "limits": "No physical control, no verified execution, no region-specific numerical guidance.",
+      "note": "Physical inventory counts can be compared against recorded quantities to identify inventory discrepancies.",
+      "review": "rule_corroborated",
+      "source_evidence": [
+        {
+          "authority": "State of Utah",
+          "id": "aaa7f8026c53ee91",
+          "jurisdiction": "US-Utah",
+          "publisher": "Utah Division of Finance",
+          "source_sha256": "f5cce82dd5fc780d0b41d21de14965a08d898a954d1e80f0141887dcfb1807f0",
+          "support_block_ids": [
+            "2f6f52b25ffc3d58",
+            "59d27a3a785dc64c",
+            "2b0fe4fd225b5d80"
+          ],
+          "url": "https://finance.utah.gov/state-agency-resources/policy/08-07_00/"
+        },
+        {
+          "authority": "US Department of State",
+          "id": "82d77e25d3d380e6",
+          "jurisdiction": "US",
+          "publisher": "US Department of State",
+          "source_sha256": "1b3ada8dd767c1093e2388e8eea7c13d215aa07f5fc105f0680b20d2977ce906",
+          "support_block_ids": [
+            "2eb5b79f0b72a8a3",
+            "820801845818516b",
+            "c457c9c81a453e6a"
+          ],
+          "url": "https://fam.state.gov/fam/14FAH01/14FAH010610.html"
+        },
+        {
+          "authority": "US Department of State",
+          "id": "54ffed8a486534f3",
+          "jurisdiction": "US",
+          "publisher": "US Department of State",
+          "source_sha256": "0d6552c81df085ebd1cc20674ae99ab9a25e3553a8d3d5cbacdf49a7d5ae2f80",
+          "support_block_ids": [
+            "c4d64d89225690e3",
+            "fe7bb8b28cd4dd26",
+            "8b25569691812d3b"
+          ],
+          "url": "https://fam.state.gov/fam/14fah01/14fah010310.html"
+        }
+      ],
+      "status": "research_only_no_robot_execution",
+      "title": "Inventory record reconciliation"
+    },
+    {
+      "executable": false,
+      "id": "receipt-document-reconciliation",
+      "limits": "No physical control, no verified execution, no region-specific numerical guidance.",
+      "note": "Receiving documentation can be checked against the identities and quantities of delivered items.",
+      "review": "rule_corroborated",
+      "source_evidence": [
+        {
+          "authority": "US Department of State",
+          "id": "3c2c4fad615bb38e",
+          "jurisdiction": "US",
+          "publisher": "US Department of State",
+          "source_sha256": "1b3ada8dd767c1093e2388e8eea7c13d215aa07f5fc105f0680b20d2977ce906",
+          "support_block_ids": [
+            "d50ebcc5b777d008",
+            "08c011112ae6a0db",
+            "dd1177506ab6b6ad"
+          ],
+          "url": "https://fam.state.gov/fam/14FAH01/14FAH010610.html"
+        },
+        {
+          "authority": "US Department of State",
+          "id": "80baf29780645749",
+          "jurisdiction": "US",
+          "publisher": "US Department of State",
+          "source_sha256": "0d6552c81df085ebd1cc20674ae99ab9a25e3553a8d3d5cbacdf49a7d5ae2f80",
+          "support_block_ids": [
+            "115eb9abb87a1584",
+            "57f6fa376fb220a2",
+            "07ac274000b573b7"
+          ],
+          "url": "https://fam.state.gov/fam/14fah01/14fah010310.html"
+        },
+        {
+          "authority": "City University of New York, York College",
+          "id": "af4cc02f76b001be",
+          "jurisdiction": "US",
+          "publisher": "CUNY York College",
+          "source_sha256": "916b1d13c2a974194f5745d27ed57e833659c31791c2baff84e2b0de2beea911",
+          "support_block_ids": [
+            "d87a94e8ee75cb06",
+            "f1431d57947c60c5",
+            "d53cee3cb0048a34"
+          ],
+          "url": "https://www.york.cuny.edu/administrative/financial-planning-and-budget/purchasing/policy-and-procedures-for-the-receipt-of-purchased-goods"
+        },
+        {
+          "authority": "Texas Tech University central receiving policy",
+          "id": "54a614d3d06bb314",
+          "jurisdiction": "US",
+          "publisher": "Texas Tech University",
+          "source_sha256": "23dd9ff78fa37bd9a16c6df3d72af0ce9ee81b8e99da95fe90fae1a5160b1ad3",
+          "support_block_ids": [
+            "704ec6d0c194b923",
+            "e69bc8d44e047e76",
+            "bdc5416b5bcffeeb"
+          ],
+          "url": "https://www.depts.ttu.edu/opmanual/op63.03.php"
+        },
+        {
+          "authority": "University of Tennessee CTAS",
+          "id": "c7422f27b78470a8",
+          "jurisdiction": "US",
+          "publisher": "UT County Technical Assistance Service",
+          "source_sha256": "a9bcc851aada3faa0dae368bf98ee0accfb854bee0c3df4f8736459283f593fc",
+          "support_block_ids": [
+            "87f6691bbdde5cf2",
+            "526d69c3c42ed60a",
+            "724837766effa58b"
+          ],
+          "url": "https://www.ctas.tennessee.edu/eli/receiving-report"
+        }
+      ],
+      "status": "research_only_no_robot_execution",
+      "title": "Receiving document reconciliation"
+    },
+    {
+      "executable": false,
+      "id": "stock-location-record",
+      "limits": "No physical control, no verified execution, no region-specific numerical guidance.",
+      "note": "Some warehouse inventory systems associate an item with its recorded storage location.",
+      "review": "rule_corroborated",
+      "source_evidence": [
+        {
+          "authority": "US Department of State",
+          "id": "91056fc36b69cd88",
+          "jurisdiction": "US",
+          "publisher": "US Department of State",
+          "source_sha256": "1b3ada8dd767c1093e2388e8eea7c13d215aa07f5fc105f0680b20d2977ce906",
+          "support_block_ids": [
+            "3c40d2ca6adf0b5a",
+            "e6b93797d0a4445c",
+            "32fc8a83101b73c0"
+          ],
+          "url": "https://fam.state.gov/fam/14FAH01/14FAH010610.html"
+        },
+        {
+          "authority": "US Department of State",
+          "id": "ba73d89aa7fb46f1",
+          "jurisdiction": "US",
+          "publisher": "US Department of State",
+          "source_sha256": "0d6552c81df085ebd1cc20674ae99ab9a25e3553a8d3d5cbacdf49a7d5ae2f80",
+          "support_block_ids": [
+            "98b320b3816da81e",
+            "b09fc7c54fb2e0db",
+            "5e3de5ae11d7e557"
+          ],
+          "url": "https://fam.state.gov/fam/14fah01/14fah010310.html"
+        },
+        {
+          "authority": "North Carolina Office of State Controller",
+          "id": "f7cd132cbde22cd2",
+          "jurisdiction": "US-NC",
+          "publisher": "NC Office of State Controller",
+          "source_sha256": "ea49656cdd952f6d4e26c882a50ccba66af5a2c897583d867f436a2afb83c083",
+          "support_block_ids": [
+            "090b90f1b5e047c9",
+            "a2728abdc3b74328",
+            "efe7120842bc3241"
+          ],
+          "url": "https://www.ncosc.gov/training/ncfs-system-training/ncfs-help-documents/inv-61-pre-built-reports-inventory"
+        }
+      ],
+      "status": "research_only_no_robot_execution",
+      "title": "Stock location association"
+    }
+  ],
+  "schema_version": "0.1",
+  "sources": [
+    {
+      "authority": "US Department of State",
+      "jurisdiction": "US",
+      "publisher": "US Department of State",
+      "sha256": "1b3ada8dd767c1093e2388e8eea7c13d215aa07f5fc105f0680b20d2977ce906",
+      "url": "https://fam.state.gov/fam/14FAH01/14FAH010610.html"
+    },
+    {
+      "authority": "US Department of State",
+      "jurisdiction": "US",
+      "publisher": "US Department of State",
+      "sha256": "0d6552c81df085ebd1cc20674ae99ab9a25e3553a8d3d5cbacdf49a7d5ae2f80",
+      "url": "https://fam.state.gov/fam/14fah01/14fah010310.html"
+    },
+    {
+      "authority": "State of Utah",
+      "jurisdiction": "US-Utah",
+      "publisher": "Utah Division of Finance",
+      "sha256": "f5cce82dd5fc780d0b41d21de14965a08d898a954d1e80f0141887dcfb1807f0",
+      "url": "https://finance.utah.gov/state-agency-resources/policy/08-07_00/"
+    },
+    {
+      "authority": "GS1 standards body",
+      "jurisdiction": "International",
+      "publisher": "GS1",
+      "sha256": "4ffe60170ae0517008aaf7631d260d5110c16b7c249c1d84ec8a8054ffc694fe",
+      "url": "https://support.gs1.org/support/solutions/articles/43000734289-what-is-a-logistics-unit-and-how-is-it-identified-"
+    },
+    {
+      "authority": "University of Tennessee CTAS",
+      "jurisdiction": "US",
+      "publisher": "UT County Technical Assistance Service",
+      "sha256": "a9bcc851aada3faa0dae368bf98ee0accfb854bee0c3df4f8736459283f593fc",
+      "url": "https://www.ctas.tennessee.edu/eli/receiving-report"
+    },
+    {
+      "authority": "Texas Tech University central receiving policy",
+      "jurisdiction": "US",
+      "publisher": "Texas Tech University",
+      "sha256": "23dd9ff78fa37bd9a16c6df3d72af0ce9ee81b8e99da95fe90fae1a5160b1ad3",
+      "url": "https://www.depts.ttu.edu/opmanual/op63.03.php"
+    },
+    {
+      "authority": "North Carolina Office of State Controller",
+      "jurisdiction": "US-NC",
+      "publisher": "NC Office of State Controller",
+      "sha256": "ea49656cdd952f6d4e26c882a50ccba66af5a2c897583d867f436a2afb83c083",
+      "url": "https://www.ncosc.gov/training/ncfs-system-training/ncfs-help-documents/inv-61-pre-built-reports-inventory"
+    },
+    {
+      "authority": "City University of New York, York College",
+      "jurisdiction": "US",
+      "publisher": "CUNY York College",
+      "sha256": "916b1d13c2a974194f5745d27ed57e833659c31791c2baff84e2b0de2beea911",
+      "url": "https://www.york.cuny.edu/administrative/financial-planning-and-budget/purchasing/policy-and-procedures-for-the-receipt-of-purchased-goods"
+    }
+  ],
+  "specialty": "warehouse-worker",
+  "status": "research_only_no_robot_execution",
+  "version": "0.1-815ecb24ded6"
+}
