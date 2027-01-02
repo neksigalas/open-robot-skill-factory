@@ -1,0 +1,597 @@
+{
+  "ai_candidates": [],
+  "ai_stage": "completed",
+  "executable": false,
+  "jurisdiction": "Cattle-focused welfare guidance references from England, Scotland, Canada, United States and Victoria. Sources are jurisdiction-specific; underlying laws may have changed. No regulatory, clinical, feeding-dose, restraint or autonomous execution guidance.",
+  "notes": [
+    {
+      "executable": false,
+      "id": "automated-system-observation",
+      "limits": "No physical control, no verified execution, no region-specific numerical guidance.",
+      "note": "Automated equipment that supports cattle welfare, including water supply, needs routine human oversight.",
+      "review": "rule_corroborated",
+      "source_evidence": [
+        {
+          "authority": "DEFRA cattle welfare code",
+          "id": "2f43b181da63c66a",
+          "jurisdiction": "England, UK",
+          "publisher": "UK Department for Environment Food and Rural Affairs",
+          "source_sha256": "6735219609266d8b65923a1e2b9f41b506a72741ca44d9bb4bf4697e36f77caf",
+          "support_block_ids": [
+            "45959347b574189f",
+            "be9897cc33ea00f1",
+            "1912faf1c9300ac2"
+          ],
+          "url": "https://www.gov.uk/government/publications/code-of-recommendations-for-the-welfare-of-livestock-cattle/code-of-recommendations-for-the-welfare-of-livestock-cattle"
+        },
+        {
+          "authority": "NFACC Beef Cattle Code",
+          "id": "610fdf630a4febb0",
+          "jurisdiction": "Canada",
+          "publisher": "National Farm Animal Care Council",
+          "source_sha256": "f8de8d5a80f53a7442fad003e1de34cc1cfb5acc6542590a6c53e6033a659de1",
+          "support_block_ids": [
+            "4bbfbacc28e117b6",
+            "5f046885642c20a3",
+            "7e315bafc8468480"
+          ],
+          "url": "https://www.nfacc.ca/beef-cattle-code"
+        }
+      ],
+      "status": "research_only_no_robot_execution",
+      "title": "Automated facility equipment observation"
+    },
+    {
+      "executable": false,
+      "id": "cattle-drinking-water-access",
+      "limits": "No physical control, no verified execution, no region-specific numerical guidance.",
+      "note": "Reliable access to clean drinking water is a basic welfare consideration for cattle.",
+      "review": "rule_corroborated",
+      "source_evidence": [
+        {
+          "authority": "DEFRA cattle welfare code",
+          "id": "23b137b412536d67",
+          "jurisdiction": "England, UK",
+          "publisher": "UK Department for Environment Food and Rural Affairs",
+          "source_sha256": "6735219609266d8b65923a1e2b9f41b506a72741ca44d9bb4bf4697e36f77caf",
+          "support_block_ids": [
+            "35ff7248222090a8",
+            "0aa1d532ec43d09c",
+            "65ac91c8826921da"
+          ],
+          "url": "https://www.gov.uk/government/publications/code-of-recommendations-for-the-welfare-of-livestock-cattle/code-of-recommendations-for-the-welfare-of-livestock-cattle"
+        },
+        {
+          "authority": "NFACC Dairy Cattle Code",
+          "id": "8938772bda60e48b",
+          "jurisdiction": "Canada",
+          "publisher": "National Farm Animal Care Council",
+          "source_sha256": "03c3564b822f963b0e1afff1c27c9e558b0c3d733f8eabdbc416a95e323086e8",
+          "support_block_ids": [
+            "18bf273ec833cd2b",
+            "3c1055330d177650",
+            "84bc74bbc13a786c"
+          ],
+          "url": "https://www.nfacc.ca/codes-of-practice/dairy-cattle/code2023"
+        },
+        {
+          "authority": "NFACC Beef Cattle Code",
+          "id": "e1b591f4075eab92",
+          "jurisdiction": "Canada",
+          "publisher": "National Farm Animal Care Council",
+          "source_sha256": "f8de8d5a80f53a7442fad003e1de34cc1cfb5acc6542590a6c53e6033a659de1",
+          "support_block_ids": [
+            "5afcb326e0c7daec",
+            "3cbc48ca809ed195",
+            "1bbc3d0261bfe25b"
+          ],
+          "url": "https://www.nfacc.ca/beef-cattle-code"
+        },
+        {
+          "authority": "Penn State Extension Water Troughs",
+          "id": "a23654dda81d88c9",
+          "jurisdiction": "Pennsylvania, US",
+          "publisher": "Pennsylvania State University Extension",
+          "source_sha256": "94f775b6fee6b5e3d4e0129d1164cfed72a52f6922ec42e3f21753e9ccfe7e0c",
+          "support_block_ids": [
+            "27d9aa968c77515b",
+            "f76b9118bd2fe923",
+            "c0e600e76e2e42f1"
+          ],
+          "url": "https://extension.psu.edu/tips-for-keeping-water-troughs-clean"
+        }
+      ],
+      "status": "research_only_no_robot_execution",
+      "title": "Access to drinking water"
+    },
+    {
+      "executable": false,
+      "id": "dry-resting-surface",
+      "limits": "No physical control, no verified execution, no region-specific numerical guidance.",
+      "note": "Dry and comfortable resting surfaces are an important component of cattle housing welfare.",
+      "review": "rule_corroborated",
+      "source_evidence": [
+        {
+          "authority": "DEFRA cattle welfare code",
+          "id": "40b2aff653598417",
+          "jurisdiction": "England, UK",
+          "publisher": "UK Department for Environment Food and Rural Affairs",
+          "source_sha256": "6735219609266d8b65923a1e2b9f41b506a72741ca44d9bb4bf4697e36f77caf",
+          "support_block_ids": [
+            "086834201fef6851",
+            "8ccb94f4bbb7ac19",
+            "d11bdc7512edc89d"
+          ],
+          "url": "https://www.gov.uk/government/publications/code-of-recommendations-for-the-welfare-of-livestock-cattle/code-of-recommendations-for-the-welfare-of-livestock-cattle"
+        },
+        {
+          "authority": "NFACC Dairy Cattle Code",
+          "id": "49c6ced87c727154",
+          "jurisdiction": "Canada",
+          "publisher": "National Farm Animal Care Council",
+          "source_sha256": "03c3564b822f963b0e1afff1c27c9e558b0c3d733f8eabdbc416a95e323086e8",
+          "support_block_ids": [
+            "ee0d2152042fa6fe",
+            "bd535177f55bca9f",
+            "69ea017a6f403b2d"
+          ],
+          "url": "https://www.nfacc.ca/codes-of-practice/dairy-cattle/code2023"
+        }
+      ],
+      "status": "research_only_no_robot_execution",
+      "title": "Dry resting surfaces"
+    },
+    {
+      "executable": false,
+      "id": "feed-water-access-competition",
+      "limits": "No physical control, no verified execution, no region-specific numerical guidance.",
+      "note": "Competition among cattle can restrict access to shared feeding and watering resources.",
+      "review": "rule_corroborated",
+      "source_evidence": [
+        {
+          "authority": "DEFRA cattle welfare code",
+          "id": "32b7e193b08dc005",
+          "jurisdiction": "England, UK",
+          "publisher": "UK Department for Environment Food and Rural Affairs",
+          "source_sha256": "6735219609266d8b65923a1e2b9f41b506a72741ca44d9bb4bf4697e36f77caf",
+          "support_block_ids": [
+            "89dcc118c8fb0a01",
+            "50cc1e6b612ec13b",
+            "f380031bde6e514f"
+          ],
+          "url": "https://www.gov.uk/government/publications/code-of-recommendations-for-the-welfare-of-livestock-cattle/code-of-recommendations-for-the-welfare-of-livestock-cattle"
+        },
+        {
+          "authority": "NFACC Beef Cattle Code",
+          "id": "81493600b688ff58",
+          "jurisdiction": "Canada",
+          "publisher": "National Farm Animal Care Council",
+          "source_sha256": "f8de8d5a80f53a7442fad003e1de34cc1cfb5acc6542590a6c53e6033a659de1",
+          "support_block_ids": [
+            "8c7f74080223fdbf",
+            "6b32f3e27732c2ae",
+            "3794047c7ef781ad"
+          ],
+          "url": "https://www.nfacc.ca/beef-cattle-code"
+        }
+      ],
+      "status": "research_only_no_robot_execution",
+      "title": "Competition at feeding and watering facilities"
+    },
+    {
+      "executable": false,
+      "id": "low-stress-stockmanship-concept",
+      "limits": "No physical control, no verified execution, no region-specific numerical guidance.",
+      "note": "Quiet, calm stockmanship is a recognized principle of routine cattle welfare.",
+      "review": "rule_corroborated",
+      "source_evidence": [
+        {
+          "authority": "NFACC Beef Cattle Code",
+          "id": "6b6939e322de7c35",
+          "jurisdiction": "Canada",
+          "publisher": "National Farm Animal Care Council",
+          "source_sha256": "f8de8d5a80f53a7442fad003e1de34cc1cfb5acc6542590a6c53e6033a659de1",
+          "support_block_ids": [
+            "af8feea16be39a45",
+            "175ccfdc1fd7508e",
+            "6c31116971b1b68f"
+          ],
+          "url": "https://www.nfacc.ca/beef-cattle-code"
+        },
+        {
+          "authority": "Victorian cattle welfare code",
+          "id": "ca40c4c3a4f149ca",
+          "jurisdiction": "Victoria, Australia",
+          "publisher": "Agriculture Victoria",
+          "source_sha256": "a3e812c5f60981c51fcb4fd38b49e25cf337d51cdb5c8196b0ddc3a7a47b4b7f",
+          "support_block_ids": [
+            "a6e27e6735775b4e",
+            "3fa5799078e4f858",
+            "de5d50a8ff8af01b"
+          ],
+          "url": "https://agriculture.vic.gov.au/livestock-and-animals/animal-welfare-victoria/pocta-act-1986/victorian-codes-of-practice-for-animal-welfare/code-of-accepted-farming-practice-for-the-welfare-of-cattle"
+        }
+      ],
+      "status": "research_only_no_robot_execution",
+      "title": "Low-stress stockmanship concept"
+    },
+    {
+      "executable": false,
+      "id": "rest-movement-space",
+      "limits": "No physical control, no verified execution, no region-specific numerical guidance.",
+      "note": "Cattle housing should be evaluated for space to rest, rise and move comfortably.",
+      "review": "rule_corroborated",
+      "source_evidence": [
+        {
+          "authority": "DEFRA cattle welfare code",
+          "id": "cf43757963ad107e",
+          "jurisdiction": "England, UK",
+          "publisher": "UK Department for Environment Food and Rural Affairs",
+          "source_sha256": "6735219609266d8b65923a1e2b9f41b506a72741ca44d9bb4bf4697e36f77caf",
+          "support_block_ids": [
+            "5482ab9a296c67b0",
+            "2dc358e89e17d586",
+            "a08a630227277ba3"
+          ],
+          "url": "https://www.gov.uk/government/publications/code-of-recommendations-for-the-welfare-of-livestock-cattle/code-of-recommendations-for-the-welfare-of-livestock-cattle"
+        },
+        {
+          "authority": "NFACC Dairy Cattle Code",
+          "id": "1a9b08739b12b7b5",
+          "jurisdiction": "Canada",
+          "publisher": "National Farm Animal Care Council",
+          "source_sha256": "03c3564b822f963b0e1afff1c27c9e558b0c3d733f8eabdbc416a95e323086e8",
+          "support_block_ids": [
+            "5057b4f457a21e1d",
+            "d55c57d61e8701f6",
+            "e7ee28ea878ede4e"
+          ],
+          "url": "https://www.nfacc.ca/codes-of-practice/dairy-cattle/code2023"
+        },
+        {
+          "authority": "NFACC Beef Cattle Code",
+          "id": "6bfb6c6b921444ca",
+          "jurisdiction": "Canada",
+          "publisher": "National Farm Animal Care Council",
+          "source_sha256": "f8de8d5a80f53a7442fad003e1de34cc1cfb5acc6542590a6c53e6033a659de1",
+          "support_block_ids": [
+            "9a07f88aee2b00f0",
+            "d8c101c820543b2d",
+            "0397e7b7c81420c9"
+          ],
+          "url": "https://www.nfacc.ca/beef-cattle-code"
+        }
+      ],
+      "status": "research_only_no_robot_execution",
+      "title": "Resting and movement space"
+    },
+    {
+      "executable": false,
+      "id": "routine-welfare-observation",
+      "limits": "No physical control, no verified execution, no region-specific numerical guidance.",
+      "note": "Regular observation of cattle and their living conditions is a routine husbandry responsibility.",
+      "review": "rule_corroborated",
+      "source_evidence": [
+        {
+          "authority": "DEFRA cattle welfare code",
+          "id": "d14e515de8465cf1",
+          "jurisdiction": "England, UK",
+          "publisher": "UK Department for Environment Food and Rural Affairs",
+          "source_sha256": "6735219609266d8b65923a1e2b9f41b506a72741ca44d9bb4bf4697e36f77caf",
+          "support_block_ids": [
+            "8a06b110d17b3f15",
+            "43a2cdaeada6cad1",
+            "758abde50b674922"
+          ],
+          "url": "https://www.gov.uk/government/publications/code-of-recommendations-for-the-welfare-of-livestock-cattle/code-of-recommendations-for-the-welfare-of-livestock-cattle"
+        },
+        {
+          "authority": "NFACC Beef Cattle Code",
+          "id": "81383c438c30be5d",
+          "jurisdiction": "Canada",
+          "publisher": "National Farm Animal Care Council",
+          "source_sha256": "f8de8d5a80f53a7442fad003e1de34cc1cfb5acc6542590a6c53e6033a659de1",
+          "support_block_ids": [
+            "d4b14194d7ff1f4a",
+            "2ecd6f045383ebaa",
+            "e630f25207d5e387"
+          ],
+          "url": "https://www.nfacc.ca/beef-cattle-code"
+        },
+        {
+          "authority": "Victorian cattle welfare code",
+          "id": "3c85ca595901f076",
+          "jurisdiction": "Victoria, Australia",
+          "publisher": "Agriculture Victoria",
+          "source_sha256": "a3e812c5f60981c51fcb4fd38b49e25cf337d51cdb5c8196b0ddc3a7a47b4b7f",
+          "support_block_ids": [
+            "e6ff990841bd433d",
+            "66d57a7264dfaad8",
+            "80ffb646bf5553f4"
+          ],
+          "url": "https://agriculture.vic.gov.au/livestock-and-animals/animal-welfare-victoria/pocta-act-1986/victorian-codes-of-practice-for-animal-welfare/code-of-accepted-farming-practice-for-the-welfare-of-cattle"
+        }
+      ],
+      "status": "research_only_no_robot_execution",
+      "title": "Routine welfare observation"
+    },
+    {
+      "executable": false,
+      "id": "shelter-weather-exposure",
+      "limits": "No physical control, no verified execution, no region-specific numerical guidance.",
+      "note": "Cattle welfare assessment includes access to suitable protection from adverse weather.",
+      "review": "rule_corroborated",
+      "source_evidence": [
+        {
+          "authority": "DEFRA cattle welfare code",
+          "id": "b6e579d668bea4b9",
+          "jurisdiction": "England, UK",
+          "publisher": "UK Department for Environment Food and Rural Affairs",
+          "source_sha256": "6735219609266d8b65923a1e2b9f41b506a72741ca44d9bb4bf4697e36f77caf",
+          "support_block_ids": [
+            "d6f0ef8556a4e25f",
+            "b0fb54896fd6e6b2",
+            "b1a60fdb55e2569c"
+          ],
+          "url": "https://www.gov.uk/government/publications/code-of-recommendations-for-the-welfare-of-livestock-cattle/code-of-recommendations-for-the-welfare-of-livestock-cattle"
+        },
+        {
+          "authority": "NFACC Beef Cattle Code",
+          "id": "cc33ffdedff52e4a",
+          "jurisdiction": "Canada",
+          "publisher": "National Farm Animal Care Council",
+          "source_sha256": "f8de8d5a80f53a7442fad003e1de34cc1cfb5acc6542590a6c53e6033a659de1",
+          "support_block_ids": [
+            "d178cb5ee32cb785",
+            "7bc20ca76ba4188d",
+            "707b0f5a0cab9fc6"
+          ],
+          "url": "https://www.nfacc.ca/beef-cattle-code"
+        },
+        {
+          "authority": "Agriculture Victoria Cattle Shelter Guidelines",
+          "id": "0addef0380510eb2",
+          "jurisdiction": "Victoria, Australia",
+          "publisher": "Agriculture Victoria",
+          "source_sha256": "856ed87b0f77e60a3b27d6f61f4137ede50eb829dbb6df0ddfd59e072c4d045f",
+          "support_block_ids": [
+            "27e40e58718be512",
+            "99042b59fa514f65"
+          ],
+          "url": "https://agriculture.vic.gov.au/livestock-and-animals/dairy/health-and-welfare/cattle-shelter-guidelines"
+        }
+      ],
+      "status": "research_only_no_robot_execution",
+      "title": "Shelter and exposure"
+    },
+    {
+      "executable": false,
+      "id": "trough-contamination-cues",
+      "limits": "No physical control, no verified execution, no region-specific numerical guidance.",
+      "note": "Manure, feed and other debris can contaminate livestock water troughs.",
+      "review": "rule_corroborated",
+      "source_evidence": [
+        {
+          "authority": "CFIA Beef Cattle On-Farm Biosecurity Standard",
+          "id": "0de3e2ec2f55a067",
+          "jurisdiction": "Canada",
+          "publisher": "Canadian Food Inspection Agency",
+          "source_sha256": "9385ff83c416e3782bfd3a2ecaa8eb7c11faf78d37ca48534f67f71cb3494b2b",
+          "support_block_ids": [
+            "768c8ecc14b66ec4",
+            "88138d5d94267c18",
+            "d9fbafefa2ff92c8"
+          ],
+          "url": "https://inspection.canada.ca/en/animal-health/terrestrial-animals/biosecurity/standards-and-principles/beef-cattle"
+        },
+        {
+          "authority": "Penn State Extension Water Troughs",
+          "id": "5dbb4e6fd6228fc4",
+          "jurisdiction": "Pennsylvania, US",
+          "publisher": "Pennsylvania State University Extension",
+          "source_sha256": "94f775b6fee6b5e3d4e0129d1164cfed72a52f6922ec42e3f21753e9ccfe7e0c",
+          "support_block_ids": [
+            "3c96760fb6dbf641",
+            "056369d2b1f68f66",
+            "ded060e58476ea2a"
+          ],
+          "url": "https://extension.psu.edu/tips-for-keeping-water-troughs-clean"
+        }
+      ],
+      "status": "research_only_no_robot_execution",
+      "title": "Water trough contamination cues"
+    },
+    {
+      "executable": false,
+      "id": "ventilation-environment",
+      "limits": "No physical control, no verified execution, no region-specific numerical guidance.",
+      "note": "Ventilation and fresh air are relevant aspects of cattle housing welfare.",
+      "review": "rule_corroborated",
+      "source_evidence": [
+        {
+          "authority": "DEFRA cattle welfare code",
+          "id": "0554b3136bf7ed77",
+          "jurisdiction": "England, UK",
+          "publisher": "UK Department for Environment Food and Rural Affairs",
+          "source_sha256": "6735219609266d8b65923a1e2b9f41b506a72741ca44d9bb4bf4697e36f77caf",
+          "support_block_ids": [
+            "9e67427abcd1a0c4",
+            "77b427c32507b00f",
+            "926c2b6f5d435bbd"
+          ],
+          "url": "https://www.gov.uk/government/publications/code-of-recommendations-for-the-welfare-of-livestock-cattle/code-of-recommendations-for-the-welfare-of-livestock-cattle"
+        },
+        {
+          "authority": "NFACC Dairy Cattle Code",
+          "id": "76b88bb2b1143483",
+          "jurisdiction": "Canada",
+          "publisher": "National Farm Animal Care Council",
+          "source_sha256": "03c3564b822f963b0e1afff1c27c9e558b0c3d733f8eabdbc416a95e323086e8",
+          "support_block_ids": [
+            "8660b6dbe1590bd7",
+            "ff8e2ae55c5b1f92",
+            "31e4447cfa327912"
+          ],
+          "url": "https://www.nfacc.ca/codes-of-practice/dairy-cattle/code2023"
+        },
+        {
+          "authority": "NFACC Beef Cattle Code",
+          "id": "1c758da7bb2f29db",
+          "jurisdiction": "Canada",
+          "publisher": "National Farm Animal Care Council",
+          "source_sha256": "f8de8d5a80f53a7442fad003e1de34cc1cfb5acc6542590a6c53e6033a659de1",
+          "support_block_ids": [
+            "0397e7b7c81420c9",
+            "694bb55e8950d83d",
+            "475aebcee1ca897d"
+          ],
+          "url": "https://www.nfacc.ca/beef-cattle-code"
+        }
+      ],
+      "status": "research_only_no_robot_execution",
+      "title": "Ventilation and housing environment"
+    },
+    {
+      "executable": false,
+      "id": "waterer-condition-observation",
+      "limits": "No physical control, no verified execution, no region-specific numerical guidance.",
+      "note": "Condition and cleanliness of cattle water troughs are routine livestock-care observation topics.",
+      "review": "rule_corroborated",
+      "source_evidence": [
+        {
+          "authority": "DEFRA cattle welfare code",
+          "id": "8d5918b087a80d12",
+          "jurisdiction": "England, UK",
+          "publisher": "UK Department for Environment Food and Rural Affairs",
+          "source_sha256": "6735219609266d8b65923a1e2b9f41b506a72741ca44d9bb4bf4697e36f77caf",
+          "support_block_ids": [
+            "b381b60d41dc61e8",
+            "c2f106ac95068b17",
+            "50c7b354e60b802e"
+          ],
+          "url": "https://www.gov.uk/government/publications/code-of-recommendations-for-the-welfare-of-livestock-cattle/code-of-recommendations-for-the-welfare-of-livestock-cattle"
+        },
+        {
+          "authority": "CFIA Beef Cattle On-Farm Biosecurity Standard",
+          "id": "0de3e2ec2f55a067",
+          "jurisdiction": "Canada",
+          "publisher": "Canadian Food Inspection Agency",
+          "source_sha256": "9385ff83c416e3782bfd3a2ecaa8eb7c11faf78d37ca48534f67f71cb3494b2b",
+          "support_block_ids": [
+            "768c8ecc14b66ec4",
+            "88138d5d94267c18",
+            "d9fbafefa2ff92c8"
+          ],
+          "url": "https://inspection.canada.ca/en/animal-health/terrestrial-animals/biosecurity/standards-and-principles/beef-cattle"
+        },
+        {
+          "authority": "Penn State Extension Water Troughs",
+          "id": "951446f4ddd86f6a",
+          "jurisdiction": "Pennsylvania, US",
+          "publisher": "Pennsylvania State University Extension",
+          "source_sha256": "94f775b6fee6b5e3d4e0129d1164cfed72a52f6922ec42e3f21753e9ccfe7e0c",
+          "support_block_ids": [
+            "f76b9118bd2fe923",
+            "c0e600e76e2e42f1",
+            "3c96760fb6dbf641"
+          ],
+          "url": "https://extension.psu.edu/tips-for-keeping-water-troughs-clean"
+        }
+      ],
+      "status": "research_only_no_robot_execution",
+      "title": "Waterer condition observation"
+    },
+    {
+      "executable": false,
+      "id": "wet-muddy-ground-observation",
+      "limits": "No physical control, no verified execution, no region-specific numerical guidance.",
+      "note": "Standing water and muddy footing in cattle pens are relevant environmental welfare observations.",
+      "review": "rule_corroborated",
+      "source_evidence": [
+        {
+          "authority": "NFACC Beef Cattle Code",
+          "id": "5d2fbea6ef8052a1",
+          "jurisdiction": "Canada",
+          "publisher": "National Farm Animal Care Council",
+          "source_sha256": "f8de8d5a80f53a7442fad003e1de34cc1cfb5acc6542590a6c53e6033a659de1",
+          "support_block_ids": [
+            "317c8550e42ee801",
+            "5f36548fb370c880",
+            "5b28c1d9e5b48119"
+          ],
+          "url": "https://www.nfacc.ca/beef-cattle-code"
+        },
+        {
+          "authority": "Victorian cattle welfare code",
+          "id": "503e78a4306ca704",
+          "jurisdiction": "Victoria, Australia",
+          "publisher": "Agriculture Victoria",
+          "source_sha256": "a3e812c5f60981c51fcb4fd38b49e25cf337d51cdb5c8196b0ddc3a7a47b4b7f",
+          "support_block_ids": [
+            "13b05cf9ef443b8b",
+            "23913649dd62b450",
+            "cf94c6f231b1c6c4"
+          ],
+          "url": "https://agriculture.vic.gov.au/livestock-and-animals/animal-welfare-victoria/pocta-act-1986/victorian-codes-of-practice-for-animal-welfare/code-of-accepted-farming-practice-for-the-welfare-of-cattle"
+        }
+      ],
+      "status": "research_only_no_robot_execution",
+      "title": "Wet and muddy ground observation"
+    }
+  ],
+  "schema_version": "0.1",
+  "sources": [
+    {
+      "authority": "Victorian cattle welfare code",
+      "jurisdiction": "Victoria, Australia",
+      "publisher": "Agriculture Victoria",
+      "sha256": "a3e812c5f60981c51fcb4fd38b49e25cf337d51cdb5c8196b0ddc3a7a47b4b7f",
+      "url": "https://agriculture.vic.gov.au/livestock-and-animals/animal-welfare-victoria/pocta-act-1986/victorian-codes-of-practice-for-animal-welfare/code-of-accepted-farming-practice-for-the-welfare-of-cattle"
+    },
+    {
+      "authority": "Agriculture Victoria Cattle Shelter Guidelines",
+      "jurisdiction": "Victoria, Australia",
+      "publisher": "Agriculture Victoria",
+      "sha256": "856ed87b0f77e60a3b27d6f61f4137ede50eb829dbb6df0ddfd59e072c4d045f",
+      "url": "https://agriculture.vic.gov.au/livestock-and-animals/dairy/health-and-welfare/cattle-shelter-guidelines"
+    },
+    {
+      "authority": "Penn State Extension Water Troughs",
+      "jurisdiction": "Pennsylvania, US",
+      "publisher": "Pennsylvania State University Extension",
+      "sha256": "94f775b6fee6b5e3d4e0129d1164cfed72a52f6922ec42e3f21753e9ccfe7e0c",
+      "url": "https://extension.psu.edu/tips-for-keeping-water-troughs-clean"
+    },
+    {
+      "authority": "CFIA Beef Cattle On-Farm Biosecurity Standard",
+      "jurisdiction": "Canada",
+      "publisher": "Canadian Food Inspection Agency",
+      "sha256": "9385ff83c416e3782bfd3a2ecaa8eb7c11faf78d37ca48534f67f71cb3494b2b",
+      "url": "https://inspection.canada.ca/en/animal-health/terrestrial-animals/biosecurity/standards-and-principles/beef-cattle"
+    },
+    {
+      "authority": "DEFRA cattle welfare code",
+      "jurisdiction": "England, UK",
+      "publisher": "UK Department for Environment Food and Rural Affairs",
+      "sha256": "6735219609266d8b65923a1e2b9f41b506a72741ca44d9bb4bf4697e36f77caf",
+      "url": "https://www.gov.uk/government/publications/code-of-recommendations-for-the-welfare-of-livestock-cattle/code-of-recommendations-for-the-welfare-of-livestock-cattle"
+    },
+    {
+      "authority": "NFACC Beef Cattle Code",
+      "jurisdiction": "Canada",
+      "publisher": "National Farm Animal Care Council",
+      "sha256": "f8de8d5a80f53a7442fad003e1de34cc1cfb5acc6542590a6c53e6033a659de1",
+      "url": "https://www.nfacc.ca/beef-cattle-code"
+    },
+    {
+      "authority": "NFACC Dairy Cattle Code",
+      "jurisdiction": "Canada",
+      "publisher": "National Farm Animal Care Council",
+      "sha256": "03c3564b822f963b0e1afff1c27c9e558b0c3d733f8eabdbc416a95e323086e8",
+      "url": "https://www.nfacc.ca/codes-of-practice/dairy-cattle/code2023"
+    }
+  ],
+  "specialty": "livestock-worker",
+  "status": "research_only_no_robot_execution",
+  "version": "0.1-312d6fd66c3a"
+}
