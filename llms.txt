@@ -18,3 +18,6 @@
 
 - [Strawberry harvesting worker registry](library/strawberry-harvesting-worker/skills.json): maturity, cultivar differences, fruit condition and market grading.
 - [Strawberry harvesting scope](library/strawberry-harvesting-worker/SKILL.md) and [last run](library/strawberry-harvesting-worker/last-run.json).
+
+- [Floor-cleaning worker registry](library/floor-cleaning-worker/skills.json): surface-specific routine care, floor condition, pedestrians and hazard recognition.
+- [Floor-cleaning scope](library/floor-cleaning-worker/SKILL.md) and [last run](library/floor-cleaning-worker/last-run.json).
