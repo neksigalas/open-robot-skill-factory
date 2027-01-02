@@ -1,5 +1,7 @@
 # Open Robot Skill Factory
 
+**Official website:** [Open Robot Skill Factory](https://open-robot-skill-factory.pages.dev/) · **Companion website:** [Robot Demand Atlas](https://robot-demand-atlas.pages.dev/)
+
 An evolving, evidence-linked occupational knowledge library for embodied AI, robotics research and AI agents.
 
 Our goal is to make occupational knowledge discoverable, structured and continuously refreshed before general-purpose robots become common. This is a public **research library**, not a robot control framework, safety certification, or guarantee of real-world competence.
