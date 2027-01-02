@@ -1,0 +1,562 @@
+{
+  "ai_candidates": [],
+  "ai_stage": "completed",
+  "executable": false,
+  "jurisdiction": "General routine civilian workplace cleaning. Source jurisdictions differ. No chemical mixing, spill remediation, powered-equipment operation or robot-specific movement guidance.",
+  "notes": [
+    {
+      "executable": false,
+      "id": "damaged-floor-trip-hazard",
+      "limits": "No physical control, no verified execution, no region-specific numerical guidance.",
+      "note": "Damaged or uneven floor surfaces can contribute to tripping hazards.",
+      "review": "rule_corroborated",
+      "source_evidence": [
+        {
+          "authority": "UK HSE",
+          "id": "3a2cbccfe5396ff5",
+          "jurisdiction": "United Kingdom",
+          "publisher": "Health and Safety Executive",
+          "source_sha256": "ff39e2d701edccee7367aa62c30f0e68f5350d7b94ab46fb7eaf67bab0d11ccf",
+          "support_block_ids": [
+            "d51c33030a9ebab0",
+            "80a1b47c3feafe39",
+            "9ffafd19d4455dac"
+          ],
+          "url": "https://www.hse.gov.uk/cleaning/topics/slips.htm"
+        },
+        {
+          "authority": "CCOHS",
+          "id": "5be5c7a3f395788c",
+          "jurisdiction": "Canada",
+          "publisher": "Canadian Centre for Occupational Health and Safety",
+          "source_sha256": "a9afd97a088ab296305c6e6628e4ec56db7fafa6d30ddeb351d19cfb5bba7cd3",
+          "support_block_ids": [
+            "508d2dc3e8e53faa",
+            "22c1f4d72770e446",
+            "f53edad5b2603a52"
+          ],
+          "url": "https://www.ccohs.ca/oshanswers/safety_haz/falls.html"
+        }
+      ],
+      "status": "research_only_no_robot_execution",
+      "title": "Damaged floor trip hazard"
+    },
+    {
+      "executable": false,
+      "id": "floor-surface-method-selection",
+      "limits": "No physical control, no verified execution, no region-specific numerical guidance.",
+      "note": "Routine floor care methods differ between hard floor surfaces and carpets.",
+      "review": "rule_corroborated",
+      "source_evidence": [
+        {
+          "authority": "SDSU Facilities Services",
+          "id": "3a841edf4e6086fb",
+          "jurisdiction": "South Dakota, US",
+          "publisher": "South Dakota State University",
+          "source_sha256": "5f9ca3c954bd33223d037b59553e207cdc1c202213a33d1ea1d1112f4674a193",
+          "support_block_ids": [
+            "766a346601d49aaa",
+            "7b0c2c5013ebe0ef",
+            "6303c1d04e811fc3"
+          ],
+          "url": "https://www.sdstate.edu/facilities-services/custodial-services"
+        },
+        {
+          "authority": "Cal Poly Humboldt Facilities Management",
+          "id": "352fbd6f9d786592",
+          "jurisdiction": "California, US",
+          "publisher": "Cal Poly Humboldt",
+          "source_sha256": "18dd802361ed348f59319c0ed244526126a5055e8bd74fc253d12788309fc3ef",
+          "support_block_ids": [
+            "ca688727f9c5070b",
+            "134e72e0328f09f9",
+            "3bc606f4d951ad3e"
+          ],
+          "url": "https://www.humboldt.edu/facilities-management/services/custodial-services/routine-custodial-services"
+        },
+        {
+          "authority": "SIU Facilities and Energy Management",
+          "id": "5697ec86c209baff",
+          "jurisdiction": "Illinois, US",
+          "publisher": "Southern Illinois University",
+          "source_sha256": "fe2665625886821db13dbd67f4cfd21f841f27e82c5e370b7848bf3d9854a9f1",
+          "support_block_ids": [
+            "a388e92043eae1db",
+            "a76fd40ad32b794b",
+            "a0c7f6e5d701655e"
+          ],
+          "url": "https://facilities.siu.edu/building-services/routine-cleaning/index.php"
+        }
+      ],
+      "status": "research_only_no_robot_execution",
+      "title": "Surface-specific floor care"
+    },
+    {
+      "executable": false,
+      "id": "hard-floor-spot-cleaning",
+      "limits": "No physical control, no verified execution, no region-specific numerical guidance.",
+      "note": "Routine hard-floor maintenance can include localized wet mopping of visible soil or stains.",
+      "review": "rule_corroborated",
+      "source_evidence": [
+        {
+          "authority": "SDSU Facilities Services",
+          "id": "ef0fa976390a4027",
+          "jurisdiction": "South Dakota, US",
+          "publisher": "South Dakota State University",
+          "source_sha256": "5f9ca3c954bd33223d037b59553e207cdc1c202213a33d1ea1d1112f4674a193",
+          "support_block_ids": [
+            "7b0c2c5013ebe0ef",
+            "6303c1d04e811fc3",
+            "c66a418a5cac3959"
+          ],
+          "url": "https://www.sdstate.edu/facilities-services/custodial-services"
+        },
+        {
+          "authority": "Cal Poly Humboldt Facilities Management",
+          "id": "6ba0ad4e45d38577",
+          "jurisdiction": "California, US",
+          "publisher": "Cal Poly Humboldt",
+          "source_sha256": "18dd802361ed348f59319c0ed244526126a5055e8bd74fc253d12788309fc3ef",
+          "support_block_ids": [
+            "1f8217269bdfb0fd",
+            "e8e5442a278838fe",
+            "d61402e5d05d28fb"
+          ],
+          "url": "https://www.humboldt.edu/facilities-management/services/custodial-services/routine-custodial-services"
+        },
+        {
+          "authority": "SIU Facilities and Energy Management",
+          "id": "0e69959e77194385",
+          "jurisdiction": "Illinois, US",
+          "publisher": "Southern Illinois University",
+          "source_sha256": "fe2665625886821db13dbd67f4cfd21f841f27e82c5e370b7848bf3d9854a9f1",
+          "support_block_ids": [
+            "b3c85234e4784a6c",
+            "7651a9b6f583857a",
+            "95850ace84f880cb"
+          ],
+          "url": "https://facilities.siu.edu/building-services/routine-cleaning/index.php"
+        }
+      ],
+      "status": "research_only_no_robot_execution",
+      "title": "Localized hard floor cleaning"
+    },
+    {
+      "executable": false,
+      "id": "large-debris-prior-care",
+      "limits": "No physical control, no verified execution, no region-specific numerical guidance.",
+      "note": "Large loose debris is commonly removed before routine dust mopping or carpet vacuuming.",
+      "review": "rule_corroborated",
+      "source_evidence": [
+        {
+          "authority": "SDSU Facilities Services",
+          "id": "f2fbaa09f906c007",
+          "jurisdiction": "South Dakota, US",
+          "publisher": "South Dakota State University",
+          "source_sha256": "5f9ca3c954bd33223d037b59553e207cdc1c202213a33d1ea1d1112f4674a193",
+          "support_block_ids": [
+            "4bc58e4cd42fe9bf",
+            "c0e9d7f62ff5c3df",
+            "fa8b1b2de2a35cc9"
+          ],
+          "url": "https://www.sdstate.edu/facilities-services/custodial-services"
+        },
+        {
+          "authority": "Cal Poly Humboldt Facilities Management",
+          "id": "6d171546b23e08d6",
+          "jurisdiction": "California, US",
+          "publisher": "Cal Poly Humboldt",
+          "source_sha256": "18dd802361ed348f59319c0ed244526126a5055e8bd74fc253d12788309fc3ef",
+          "support_block_ids": [
+            "2a10bd8af8b164b6",
+            "260035b57347b354",
+            "5b0f93661f9d5e17"
+          ],
+          "url": "https://www.humboldt.edu/facilities-management/services/custodial-services/routine-custodial-services"
+        }
+      ],
+      "status": "research_only_no_robot_execution",
+      "title": "Large debris before routine floor care"
+    },
+    {
+      "executable": false,
+      "id": "pedestrian-traffic-cleaning",
+      "limits": "No physical control, no verified execution, no region-specific numerical guidance.",
+      "note": "The timing of floor maintenance can be planned around periods with fewer pedestrians.",
+      "review": "rule_corroborated",
+      "source_evidence": [
+        {
+          "authority": "UT Dallas Institutional Risk and Safety",
+          "id": "81f0411aa2033e19",
+          "jurisdiction": "Texas, US",
+          "publisher": "University of Texas at Dallas",
+          "source_sha256": "c589a5630ac1820d368f6c189e77cf708d8ef60d573bb1d6993ae5a872bf73e8",
+          "support_block_ids": [
+            "a257a8fae25357e5",
+            "b199d311dac18376",
+            "12acb4938f886ea6"
+          ],
+          "url": "https://risk-safety.utdallas.edu/occupational-health-and-safety/custodial-safety/"
+        },
+        {
+          "authority": "UK HSE",
+          "id": "92d8e926b76aee53",
+          "jurisdiction": "United Kingdom",
+          "publisher": "Health and Safety Executive",
+          "source_sha256": "ffcbcc88fdfa015c545c998aa3f9ebe67a065353ec9ecbcc4fecd6f6dd0d112d",
+          "support_block_ids": [
+            "e60cdea4331af889",
+            "cb490c8d02d0bd29",
+            "e1d832719798fd01"
+          ],
+          "url": "https://www.hse.gov.uk/slips/cleaning.htm"
+        }
+      ],
+      "status": "research_only_no_robot_execution",
+      "title": "Pedestrian traffic considerations"
+    },
+    {
+      "executable": false,
+      "id": "persistent-floor-wear-stains",
+      "limits": "No physical control, no verified execution, no region-specific numerical guidance.",
+      "note": "Visible wear or persistent staining may remain on floors after routine custodial cleaning.",
+      "review": "rule_corroborated",
+      "source_evidence": [
+        {
+          "authority": "SDSU Facilities Services",
+          "id": "dc51b77e9c302ff1",
+          "jurisdiction": "South Dakota, US",
+          "publisher": "South Dakota State University",
+          "source_sha256": "5f9ca3c954bd33223d037b59553e207cdc1c202213a33d1ea1d1112f4674a193",
+          "support_block_ids": [
+            "1e25ec816a9606a3",
+            "7f672b5f25390889",
+            "15405364a6ce3690"
+          ],
+          "url": "https://www.sdstate.edu/facilities-services/custodial-services"
+        },
+        {
+          "authority": "Cal Poly Humboldt Facilities Management",
+          "id": "ad6695f6d6d76fe4",
+          "jurisdiction": "California, US",
+          "publisher": "Cal Poly Humboldt",
+          "source_sha256": "18dd802361ed348f59319c0ed244526126a5055e8bd74fc253d12788309fc3ef",
+          "support_block_ids": [
+            "bf17feee12f0c627",
+            "a34cb3af196e865d",
+            "2a10bd8af8b164b6"
+          ],
+          "url": "https://www.humboldt.edu/facilities-management/services/custodial-services/routine-custodial-services"
+        }
+      ],
+      "status": "research_only_no_robot_execution",
+      "title": "Residual floor wear and stains"
+    },
+    {
+      "executable": false,
+      "id": "room-corner-dirt-observation",
+      "limits": "No physical control, no verified execution, no region-specific numerical guidance.",
+      "note": "Room corners can accumulate dirt or dust residue between cleaning visits.",
+      "review": "rule_corroborated",
+      "source_evidence": [
+        {
+          "authority": "Cal Poly Humboldt Facilities Management",
+          "id": "2022f9f0712d784a",
+          "jurisdiction": "California, US",
+          "publisher": "Cal Poly Humboldt",
+          "source_sha256": "18dd802361ed348f59319c0ed244526126a5055e8bd74fc253d12788309fc3ef",
+          "support_block_ids": [
+            "e8e5442a278838fe",
+            "d61402e5d05d28fb",
+            "88ccbe75e3e5dfcb"
+          ],
+          "url": "https://www.humboldt.edu/facilities-management/services/custodial-services/routine-custodial-services"
+        },
+        {
+          "authority": "SIU Facilities and Energy Management",
+          "id": "4636fa3d71566110",
+          "jurisdiction": "Illinois, US",
+          "publisher": "Southern Illinois University",
+          "source_sha256": "fe2665625886821db13dbd67f4cfd21f841f27e82c5e370b7848bf3d9854a9f1",
+          "support_block_ids": [
+            "5eae090838e46d7c",
+            "dddd8de11c261469",
+            "5c04e79ffca1aa28"
+          ],
+          "url": "https://facilities.siu.edu/building-services/routine-cleaning/index.php"
+        }
+      ],
+      "status": "research_only_no_robot_execution",
+      "title": "Room corner dirt observation"
+    },
+    {
+      "executable": false,
+      "id": "trailing-cord-trip-hazard",
+      "limits": "No physical control, no verified execution, no region-specific numerical guidance.",
+      "note": "Trailing electrical cords across floor routes can present trip hazards.",
+      "review": "rule_corroborated",
+      "source_evidence": [
+        {
+          "authority": "UK HSE",
+          "id": "bd6f11d05006f238",
+          "jurisdiction": "United Kingdom",
+          "publisher": "Health and Safety Executive",
+          "source_sha256": "ff39e2d701edccee7367aa62c30f0e68f5350d7b94ab46fb7eaf67bab0d11ccf",
+          "support_block_ids": [
+            "2714c2a70dab52f1",
+            "2020e111af89d9e8",
+            "0c95d42635f5efe1"
+          ],
+          "url": "https://www.hse.gov.uk/cleaning/topics/slips.htm"
+        },
+        {
+          "authority": "CCOHS",
+          "id": "2c0afa9d6381afa2",
+          "jurisdiction": "Canada",
+          "publisher": "Canadian Centre for Occupational Health and Safety",
+          "source_sha256": "a9afd97a088ab296305c6e6628e4ec56db7fafa6d30ddeb351d19cfb5bba7cd3",
+          "support_block_ids": [
+            "0835c79bb61ed4e2",
+            "45bcb3185dcf5967",
+            "6edb5ea25a4c3284"
+          ],
+          "url": "https://www.ccohs.ca/oshanswers/safety_haz/falls.html"
+        }
+      ],
+      "status": "research_only_no_robot_execution",
+      "title": "Trailing cable trip hazard"
+    },
+    {
+      "executable": false,
+      "id": "walkway-obstructions",
+      "limits": "No physical control, no verified execution, no region-specific numerical guidance.",
+      "note": "Loose objects and clutter in pedestrian routes are potential tripping hazards.",
+      "review": "rule_corroborated",
+      "source_evidence": [
+        {
+          "authority": "CCOHS",
+          "id": "904c328b9fd4bf9c",
+          "jurisdiction": "Canada",
+          "publisher": "Canadian Centre for Occupational Health and Safety",
+          "source_sha256": "a9afd97a088ab296305c6e6628e4ec56db7fafa6d30ddeb351d19cfb5bba7cd3",
+          "support_block_ids": [
+            "9b2aac7952559c9a",
+            "bb637e5ff1ba306d",
+            "bbe623997b90fa64"
+          ],
+          "url": "https://www.ccohs.ca/oshanswers/safety_haz/falls.html"
+        },
+        {
+          "authority": "UT Dallas Institutional Risk and Safety",
+          "id": "19a28c0bced7c92c",
+          "jurisdiction": "Texas, US",
+          "publisher": "University of Texas at Dallas",
+          "source_sha256": "c589a5630ac1820d368f6c189e77cf708d8ef60d573bb1d6993ae5a872bf73e8",
+          "support_block_ids": [
+            "319e680ec3a5c4f5",
+            "52014f6c5b967475",
+            "81023e87585b4943"
+          ],
+          "url": "https://risk-safety.utdallas.edu/occupational-health-and-safety/custodial-safety/"
+        }
+      ],
+      "status": "research_only_no_robot_execution",
+      "title": "Obstructed walking routes"
+    },
+    {
+      "executable": false,
+      "id": "wet-area-warning-marking",
+      "limits": "No physical control, no verified execution, no region-specific numerical guidance.",
+      "note": "Warning signs or markers can identify wet floor areas to nearby occupants.",
+      "review": "rule_corroborated",
+      "source_evidence": [
+        {
+          "authority": "UK HSE",
+          "id": "36dd12a6edeff2b7",
+          "jurisdiction": "United Kingdom",
+          "publisher": "Health and Safety Executive",
+          "source_sha256": "ff39e2d701edccee7367aa62c30f0e68f5350d7b94ab46fb7eaf67bab0d11ccf",
+          "support_block_ids": [
+            "f85b79c6a682f46d",
+            "f67b8fcdd5ad78ff",
+            "e3f9498e01c96b86"
+          ],
+          "url": "https://www.hse.gov.uk/cleaning/topics/slips.htm"
+        },
+        {
+          "authority": "CCOHS",
+          "id": "0a70192682eb20ce",
+          "jurisdiction": "Canada",
+          "publisher": "Canadian Centre for Occupational Health and Safety",
+          "source_sha256": "a9afd97a088ab296305c6e6628e4ec56db7fafa6d30ddeb351d19cfb5bba7cd3",
+          "support_block_ids": [
+            "8a7a13c55246c741",
+            "34cb1cd48d55a52f",
+            "177bb5143fd67872"
+          ],
+          "url": "https://www.ccohs.ca/oshanswers/safety_haz/falls.html"
+        },
+        {
+          "authority": "CCOHS",
+          "id": "1166d07813f42c6a",
+          "jurisdiction": "Canada",
+          "publisher": "Canadian Centre for Occupational Health and Safety",
+          "source_sha256": "7e6401c7a93377d72d3defaac8048d14882690a033859f62acb98a7ca3996085",
+          "support_block_ids": [
+            "9179a28805f0efd5",
+            "c72bc223fdb22e0d",
+            "2773916d9c267f21"
+          ],
+          "url": "https://www.ccohs.ca/oshanswers/hsprograms/housekeeping/house.html"
+        },
+        {
+          "authority": "UT Dallas Institutional Risk and Safety",
+          "id": "81f0411aa2033e19",
+          "jurisdiction": "Texas, US",
+          "publisher": "University of Texas at Dallas",
+          "source_sha256": "c589a5630ac1820d368f6c189e77cf708d8ef60d573bb1d6993ae5a872bf73e8",
+          "support_block_ids": [
+            "a257a8fae25357e5",
+            "b199d311dac18376",
+            "12acb4938f886ea6"
+          ],
+          "url": "https://risk-safety.utdallas.edu/occupational-health-and-safety/custodial-safety/"
+        },
+        {
+          "authority": "UK HSE",
+          "id": "d1d97e8449278bba",
+          "jurisdiction": "United Kingdom",
+          "publisher": "Health and Safety Executive",
+          "source_sha256": "ffcbcc88fdfa015c545c998aa3f9ebe67a065353ec9ecbcc4fecd6f6dd0d112d",
+          "support_block_ids": [
+            "e5c9c9296d3a23b5",
+            "66c61b7d7027eade",
+            "53d0a476bbe37f76"
+          ],
+          "url": "https://www.hse.gov.uk/slips/cleaning.htm"
+        }
+      ],
+      "status": "research_only_no_robot_execution",
+      "title": "Wet area warnings"
+    },
+    {
+      "executable": false,
+      "id": "wet-floor-slip-hazard",
+      "limits": "No physical control, no verified execution, no region-specific numerical guidance.",
+      "note": "Wet floor surfaces can increase slip risk for people during routine floor care.",
+      "review": "rule_corroborated",
+      "source_evidence": [
+        {
+          "authority": "UK HSE",
+          "id": "f659b24bc791ab90",
+          "jurisdiction": "United Kingdom",
+          "publisher": "Health and Safety Executive",
+          "source_sha256": "ff39e2d701edccee7367aa62c30f0e68f5350d7b94ab46fb7eaf67bab0d11ccf",
+          "support_block_ids": [
+            "54f6609976e9f5d3",
+            "4bc4fe468cb0ddf8",
+            "246d4f6eba890991"
+          ],
+          "url": "https://www.hse.gov.uk/cleaning/topics/slips.htm"
+        },
+        {
+          "authority": "CCOHS",
+          "id": "e8b92ac9bbb0b07a",
+          "jurisdiction": "Canada",
+          "publisher": "Canadian Centre for Occupational Health and Safety",
+          "source_sha256": "a9afd97a088ab296305c6e6628e4ec56db7fafa6d30ddeb351d19cfb5bba7cd3",
+          "support_block_ids": [
+            "ce7650d56aa62c91",
+            "759cc4e087459415",
+            "8c17f6b1ea662416"
+          ],
+          "url": "https://www.ccohs.ca/oshanswers/safety_haz/falls.html"
+        },
+        {
+          "authority": "UT Dallas Institutional Risk and Safety",
+          "id": "19a28c0bced7c92c",
+          "jurisdiction": "Texas, US",
+          "publisher": "University of Texas at Dallas",
+          "source_sha256": "c589a5630ac1820d368f6c189e77cf708d8ef60d573bb1d6993ae5a872bf73e8",
+          "support_block_ids": [
+            "319e680ec3a5c4f5",
+            "52014f6c5b967475",
+            "81023e87585b4943"
+          ],
+          "url": "https://risk-safety.utdallas.edu/occupational-health-and-safety/custodial-safety/"
+        }
+      ],
+      "status": "research_only_no_robot_execution",
+      "title": "Wet floor slip hazard"
+    }
+  ],
+  "schema_version": "0.1",
+  "sources": [
+    {
+      "authority": "SIU Facilities and Energy Management",
+      "jurisdiction": "Illinois, US",
+      "publisher": "Southern Illinois University",
+      "sha256": "fe2665625886821db13dbd67f4cfd21f841f27e82c5e370b7848bf3d9854a9f1",
+      "url": "https://facilities.siu.edu/building-services/routine-cleaning/index.php"
+    },
+    {
+      "authority": "UT Dallas Institutional Risk and Safety",
+      "jurisdiction": "Texas, US",
+      "publisher": "University of Texas at Dallas",
+      "sha256": "c589a5630ac1820d368f6c189e77cf708d8ef60d573bb1d6993ae5a872bf73e8",
+      "url": "https://risk-safety.utdallas.edu/occupational-health-and-safety/custodial-safety/"
+    },
+    {
+      "authority": "CCOHS",
+      "jurisdiction": "Canada",
+      "publisher": "Canadian Centre for Occupational Health and Safety",
+      "sha256": "7e6401c7a93377d72d3defaac8048d14882690a033859f62acb98a7ca3996085",
+      "url": "https://www.ccohs.ca/oshanswers/hsprograms/housekeeping/house.html"
+    },
+    {
+      "authority": "CCOHS",
+      "jurisdiction": "Canada",
+      "publisher": "Canadian Centre for Occupational Health and Safety",
+      "sha256": "a9afd97a088ab296305c6e6628e4ec56db7fafa6d30ddeb351d19cfb5bba7cd3",
+      "url": "https://www.ccohs.ca/oshanswers/safety_haz/falls.html"
+    },
+    {
+      "authority": "UK HSE",
+      "jurisdiction": "United Kingdom",
+      "publisher": "Health and Safety Executive",
+      "sha256": "ff39e2d701edccee7367aa62c30f0e68f5350d7b94ab46fb7eaf67bab0d11ccf",
+      "url": "https://www.hse.gov.uk/cleaning/topics/slips.htm"
+    },
+    {
+      "authority": "UK HSE",
+      "jurisdiction": "United Kingdom",
+      "publisher": "Health and Safety Executive",
+      "sha256": "ffcbcc88fdfa015c545c998aa3f9ebe67a065353ec9ecbcc4fecd6f6dd0d112d",
+      "url": "https://www.hse.gov.uk/slips/cleaning.htm"
+    },
+    {
+      "authority": "Cal Poly Humboldt Facilities Management",
+      "jurisdiction": "California, US",
+      "publisher": "Cal Poly Humboldt",
+      "sha256": "18dd802361ed348f59319c0ed244526126a5055e8bd74fc253d12788309fc3ef",
+      "url": "https://www.humboldt.edu/facilities-management/services/custodial-services/routine-custodial-services"
+    },
+    {
+      "authority": "US OSHA",
+      "jurisdiction": "United States",
+      "publisher": "US Occupational Safety and Health Administration",
+      "sha256": "603236729c017ffcd2b3c095fc08545f62609e57661387048f0541839fe7aa24",
+      "url": "https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.22/"
+    },
+    {
+      "authority": "SDSU Facilities Services",
+      "jurisdiction": "South Dakota, US",
+      "publisher": "South Dakota State University",
+      "sha256": "5f9ca3c954bd33223d037b59553e207cdc1c202213a33d1ea1d1112f4674a193",
+      "url": "https://www.sdstate.edu/facilities-services/custodial-services"
+    }
+  ],
+  "specialty": "floor-cleaning-worker",
+  "status": "research_only_no_robot_execution",
+  "version": "0.1-547a4c5c6148"
+}
